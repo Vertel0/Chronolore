@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChronoLore — Великая Летопись и Военный Стол Вестероса</title>
+  <link rel="stylesheet" href="/static/map.css?v=180.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cinzel:wght@400;600;700;800;900&family=Ruslan+Display&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+</head>
+<body class="map-table-body">
+  
+  <!-- Полноэкранный 60FPS Canvas для плавного таймлапса города -->
+  <canvas id="bgCanvas" class="bg-timelapse-canvas"></canvas>
+
+  <!-- ОСНОВНАЯ СЦЕНА: КАРТА ВЕСТЕРОСА И 3 ПРОЗРАЧНЫХ PNG-ФОЛИАНТА -->
+  <div id="tableScene" class="table-scene">
+    
+    <!-- Верхняя панель: Название -->
+    <header class="table-header">
+      <div class="header-branding">
+        <div class="war-icon-sigil"><img src="/static/icons/sigil_map_westeros.svg" class="sigil-img" alt="Westeros Sigil"></div>
+        <div>
+          <h1>CHRONOLORE</h1>
+          <p>ВОЕННЫЙ СТОЛ СЕМИ КОРОЛЕВСТВ • ЛЕТОПИСЬ БЕЗ СПОЙЛЕРОВ</p>
+        </div>
+      </div>
+    </header>
+
+    <!-- Медная Линейка Времени (Timeline Ruler) -->
+    <div class="brass-ruler-panel" id="brassRulerPanel">
+      <!-- ГРЯЗНЫЙ ВЕРХНИЙ СЛОЙ С МАСКОЙ-ФОНАРИКОМ -->
+      <div class="dirty-timeline-overlay" id="dirtyTimelineOverlay"></div>
+      <div class="flashlight-beam-glow" id="flashlightGlow"></div>
+      <div class="ruler-bolt-rivet top-l"></div>
+      <div class="ruler-bolt-rivet top-r"></div>
+      <div class="ruler-bolt-rivet bot-l"></div>
+      <div class="ruler-bolt-rivet bot-r"></div>
+
+      <div class="brass-ruler-header">
+        <div class="brass-title">
+          <img src="/static/icons/sigil_hourglass.svg" class="sigil-inline-icon" alt="Astrolabe">
+          <span>МЕДНАЯ ЛИНЕЙКА ВРЕМЕНИ:</span>
+        </div>
+        <div class="brass-badge" id="rulerTimelineDisplay">S01E01</div>
+      </div>
+      <div class="brass-slider-wrapper">
+        <input type="range" id="mapTimelineSlider" min="0" max="1000" step="1" value="0" oninput="handleTimelineRulerInput()" onchange="handleTimelineRulerChange()">
+        <div class="brass-ticks">
+          <span>СЕЗОН 1</span>
+          <span>СЕЗОН 2</span>
+          <span>СЕЗОН 3</span>
+          <span>СЕЗОН 4</span>
+          <span>СЕЗОН 5</span>
+          <span>СЕЗОН 6</span>
+          <span>СЕЗОН 7</span>
+          <span>СЕЗОН 8</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Стол с Картой и 3 Реалистичными PNG-Книгами + Свитком -->
+    <main class="war-table-arena">
+      
+      <!-- Инструкция -->
+      <div class="table-prompt-banner">
+        <div style="display:flex; align-items:center; gap:8px;"><img src="/static/icons/sigil_tome_relics.svg" class="sigil-inline-icon" alt="Valyrian Steel"><span>ВЫБЕРИТЕ ФОЛИАНТ, ЧТОБЫ ВЗЯТЬ ЕГО СО СТОЛА И ОТКРЫТЬ ЛЕТОПИСЬ:</span></div>
+      </div>
+
+      <div class="books-showcase">
+        
+        <!-- КНИГА 1: ПЕРСОНАЖИ (Прозрачный PNG Гримуар Королей) -->
+        <div class="tome-item tome-characters" id="tomeCard_character" onclick="pickupAndOpenBook('character')">
+          <div class="png-book-wrapper">
+            <img src="/static/images/book_crimson.png" class="pure-png-object" alt="Том I: Персонажи">
+          </div>
+          <div class="wax-seal-plaque">
+            <div class="seal-icon-disc"><img src="/static/icons/sigil_tome_characters.svg" class="sigil-seal-img" alt="Crown"></div>
+            <span>ТОМ I: ПЕРСОНЫ</span>
+          </div>
+        </div>
+
+        <!-- КНИГА 2: ЛОКАЦИИ (Прозрачный PNG Атлас Замков) -->
+        <div class="tome-item tome-locations" id="tomeCard_location" onclick="pickupAndOpenBook('location')">
+          <div class="png-book-wrapper">
+            <img src="/static/images/book_sapphire.png" class="pure-png-object" alt="Том II: Цитадели">
+          </div>
+          <div class="wax-seal-plaque sapphire-plaque">
+            <div class="seal-icon-disc"><img src="/static/icons/sigil_tome_locations.svg" class="sigil-seal-img" alt="Fortress"></div>
+            <span>ТОМ II: ЦИТАДЕЛИ</span>
+          </div>
+        </div>
+
+        <!-- КНИГА 3: АРТЕФАКТЫ (Прозрачный PNG Гримуар Реликвий) -->
+        <div class="tome-item tome-artifacts" id="tomeCard_artifact" onclick="pickupAndOpenBook('artifact')">
+          <div class="png-book-wrapper">
+            <img src="/static/images/book_emerald.png" class="pure-png-object" alt="Том III: Реликвии">
+          </div>
+          <div class="wax-seal-plaque obsidian-plaque">
+            <div class="seal-icon-disc"><img src="/static/icons/sigil_tome_relics.svg" class="sigil-seal-img" alt="Relic"></div>
+            <span>ТОМ III: РЕЛИКВИИ</span>
+          </div>
+        </div>
+
+        <!-- СВИТОК ПОИСКА (Прозрачный PNG Свиток с Сургучом) -->
+        <div class="tome-item scroll-search-item" id="scrollSearchItem" onclick="pickupAndOpenScroll()">
+          <div class="png-book-wrapper">
+            <img src="/static/images/scroll_raven.png" class="pure-png-object scroll-png" alt="Воронья Почта ИИ">
+          </div>
+          <div class="wax-seal-plaque gold-plaque">
+            <div class="seal-icon-disc"><img src="/static/icons/sigil_tome_raven.svg" class="sigil-seal-img" alt="Raven"></div>
+            <span>ВОРОНЬЯ ПОЧТА ИИ</span>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+
+  <!-- ИНТЕРАКТИВНЫЙ СКРИПТОРИЙ: ДОСКА РЫЦАРСКИХ ЗНАМЕН + РАЗВЕРНУТЫЙ СВИТОК -->
+  <div id="bookOverlay" class="book-modal-overlay" style="display: none;">
+    <div class="physical-scriptorium-stage">
+      
+      <!-- Верхняя плашка управления -->
+      <div class="scriptorium-props-bar">
+        <button class="wax-seal-action-btn close-tome-seal" onclick="closeBookModal()">
+          <span class="seal-btn-gem">✕</span>
+          <span>ПОЛОЖИТЬ НА СТОЛ</span>
+        </button>
+        
+        <div class="maester-tome-stamp" id="currentBookTypeBadge">ТОМ I: ПЕРСОНАЖИ ВЕСТЕРОСА</div>
+        
+        <div class="maester-page-stamp" id="pageCounterDisplay">ЗАПИСЬ 1 ИЗ 1</div>
+      </div>
+
+      <!-- Сами физические предметы на столе -->
+      <div class="props-layout-arena">
+        
+        <!-- ПРЕДМЕТ 1: ФИЗИЧЕСКАЯ ДОСКА ЗАКЛАДОК (РЫЦАРСКИЕ ФЛАГИ) -->
+        <div class="physical-bookmark-board-object">
+          <div class="board-carved-top-crest">
+            <div class="board-crest-icon"><img src="/static/icons/sigil_pennant.svg" class="sigil-inline-icon" alt="Banner"></div>
+            <div class="board-crest-title">РЕЕСТР ЗАКЛАДОК</div>
+            <div class="board-brass-stud left-stud"></div>
+            <div class="board-brass-stud right-stud"></div>
+          </div>
+
+          <!-- Стеллаж с развевающимися рыцарскими флагами -->
+          <div class="board-slats-container" id="ribbonBookmarksList">
+            <!-- Интерактивные рыцарские флаги -->
+          </div>
+
+          <!-- Нижняя латунная планка с селектором -->
+          <div class="board-brass-bottom-bar">
+            <label for="modalEntitySelector">ПЕРЕЛИСТНУТЬ ПО ИМЕНИ:</label>
+            <select id="modalEntitySelector" onchange="onEntitySelectorChange()"></select>
+          </div>
+        </div>
+
+        <!-- ПРЕДМЕТ 2: ФИЗИЧЕСКИЙ РАЗВЕРНУТЫЙ СВИТОК ЛЕТОПИСИ -->
+        <div class="physical-scroll-manuscript-object">
+          
+          <!-- Верхний точеный деревянный валик свитка -->
+          <div class="physical-roller roller-top">
+            <div class="wood-spindle-knob knob-left"></div>
+            <div class="wood-spindle-cylinder">
+              <span>✦ ЛЕТОПИСЬ ЦИТАДЕЛИ СТАРОМЕСТА ✦</span>
+            </div>
+            <div class="wood-spindle-knob knob-right"></div>
+          </div>
+
+          <!-- Само пергаментное полотно свитка -->
+          <div class="physical-parchment-sheet">
+            
+            <!-- Шапка свитка: Герб, Имя и Статус -->
+            <div class="scroll-manuscript-header">
+              <div class="scroll-hero-cameo">
+                <div class="cameo-brass-ring" id="modalHeroAvatar">👤</div>
+                <div class="cameo-info">
+                  <h2 id="modalHeroName" class="scroll-hero-title">ИМЯ ПЕРСОНЫ</h2>
+                  <div class="scroll-status-tag" id="modalHeroWaxStatus">ДЕЙСТВУЕТ К СЕЙ СЕРИИ</div>
+                </div>
+              </div>
+              <div class="scroll-episode-stamp" id="leftPageEpisodeStamp">S01E01</div>
+            </div>
+
+            <!-- Резюме текущего состояния на пергаменте -->
+            <div class="scroll-current-state-card">
+              <div class="state-card-rubric">ПОЛОЖЕНИЕ К ВЫБРАННОЙ СЕРИИ:</div>
+              <p id="modalHeroCurrentText" class="state-card-text">Загрузка хроники...</p>
+            </div>
+
+            <!-- Разделитель свитка -->
+            <div class="scroll-quill-divider">
+              <span class="divider-line"></span>
+              <div class="divider-feather-box"><img src="/static/icons/sigil_quill_maester.svg" class="sigil-inline-icon" alt="Quill"><span>ХРОНИКА СВЕРШИВШИХСЯ ДЕЯНИЙ</span><img src="/static/icons/sigil_quill_maester.svg" class="sigil-inline-icon" alt="Quill" style="transform:scaleX(-1);"></div>
+              <span class="divider-line"></span>
+            </div>
+
+            <!-- Список записей летописи с буквицами -->
+            <div class="scroll-chronicle-body" id="ancientScrollContainer">
+              <div class="manuscript-chronicle-list" id="modalChronicleStream">
+                <!-- Абзацы с буквицами -->
+              </div>
+            </div>
+
+            <!-- Нижняя панель перелистывания на пергаменте -->
+            <div class="scroll-manuscript-footer">
+              <button class="wax-seal-action-btn" id="prevPageBtn" onclick="flipToPrevEntity()">
+                <span class="seal-btn-gem">❮</span>
+                <span>ПРЕДЫДУЩИЙ СВИТОК</span>
+              </button>
+              <div class="citadel-embossed-stamp">МЕЙСТЕРСКИЙ АРХИВ</div>
+              <button class="wax-seal-action-btn" id="nextPageBtn" onclick="flipToNextEntity()">
+                <span>СЛЕДУЮЩИЙ СВИТОК</span>
+                <span class="seal-btn-gem">❯</span>
+              </button>
+            </div>
+
+          </div>
+
+          <!-- Нижний точеный деревянный валик свитка -->
+          <div class="physical-roller roller-bottom">
+            <div class="wood-spindle-knob knob-left"></div>
+            <div class="wood-spindle-cylinder">
+              <span>✦ ПЕЧАТЬ ВЕРХОВНОГО МЕЙСТЕРА ✦</span>
+            </div>
+            <div class="wood-spindle-knob knob-right"></div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </div>
+
+
+  <!-- МОДАЛЬНОЕ ОКНО: СКРИПТОРИЙ ИИ (ВОРОНЬЯ ПОЧТА) -->
+  <div id="searchScrollOverlay" class="book-modal-overlay" style="display: none;">
+    <div class="scroll-modal-container">
+      <button class="wax-seal-close-btn" onclick="closeSearchScrollModal()">✕</button>
+
+      <div class="scroll-modal-header">
+        <div class="raven-seal-badge"><img src="/static/icons/sigil_tome_raven.svg" class="sigil-seal-img" alt="Raven"></div>
+        <div>
+          <h2>СКРИПТОРИЙ ЦИТАДЕЛИ • ЗАПРОС МЕЙСТЕРАМ</h2>
+          <p>Спросите любую тайну сюжета. Ответ будет дан строго по событиям до выбранной серии.</p>
+        </div>
+      </div>
+
+      <div class="scroll-modal-body">
+        <div class="search-quill-group">
+          <input type="text" id="mapSearchInput" class="quill-input" placeholder="Например: Кто такой Джон Сноу? / Что произошло на Красной Свадьбе?" onkeypress="if(event.key==='Enter') executeMapSearch()">
+          <button class="wax-seal-submit-btn" onclick="executeMapSearch()">
+            <img src="/static/icons/sigil_quill_maester.svg" class="sigil-inline-icon" alt="Send">
+            <span>ОТПРАВИТЬ ВОРОНА</span>
+          </button>
+        </div>
+
+        <div class="quick-scroll-prompts">
+          <span class="quick-prompt-label">БЫСТРЫЕ СВИТКИ:</span>
+          <button class="seal-chip-btn" onclick="setMapSearch('Кто отравил Джона Аррена?')">ЯД ДЖОНА АРРЕНА</button>
+          <button class="seal-chip-btn" onclick="setMapSearch('Что произошло на Красной Свадьбе?')">КРАСНАЯ СВАДЬБА</button>
+          <button class="seal-chip-btn" onclick="setMapSearch('Кто такие Белые Ходоки?')">БЕЛЫЕ ХОДОКИ</button>
+          <button class="seal-chip-btn" onclick="setMapSearch('Что такое валирийская сталь?')">ВАЛИРИЙСКАЯ СТАЛЬ</button>
+        </div>
+
+        <div id="mapSearchLoading" style="display: none; text-align:center; padding:24px;">
+          <div class="quill-spinner"></div>
+          <p class="search-loading-text">МЕЙСТЕРЫ РАЗВОРАЧИВАЮТ ДРЕВНИЕ СВИТКИ...</p>
+        </div>
+
+        <div id="mapSearchResultBox" class="maester-answer-scroll" style="display: none;">
+          <div class="scroll-stamp-header">
+            <img src="/static/icons/sigil_tome_raven.svg" class="sigil-inline-icon" alt="Raven"><span>СВИТОК С ОТВЕТОМ ЦИТАДЕЛИ:</span>
+          </div>
+          <div class="scroll-answer-text" id="mapSearchAnswer"></div>
+          
+          <div id="mapSourcesContainer" style="margin-top:16px;">
+            <div class="sources-header-rubric">
+              ✦ ИСПОЛЬЗОВАННЫЕ ЗАПИСИ ЦИТАДЕЛИ:
+            </div>
+            <div id="mapSourcesList" style="display:flex; flex-direction:column; gap:8px;"></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="/static/map.js?v=180.0"></script>
+</body>
+</html>

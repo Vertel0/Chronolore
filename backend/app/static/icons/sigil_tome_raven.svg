@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="ravenGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="80%" stop-color="#c59b27"/>
+      <stop offset="100%" stop-color="#542e05"/>
+    </radialGradient>
+    <radialGradient id="ravenDark" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#475569"/>
+      <stop offset="60%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#020617"/>
+    </radialGradient>
+  </defs>
+  <!-- Raven in Flight with Spread Wings -->
+  <path d="M50 24 C38 10 18 18 10 36 C24 38 34 46 42 56 C44 48 46 36 50 24 Z" fill="url(#ravenDark)" stroke="url(#ravenGold)" stroke-width="1.5"/>
+  <path d="M50 24 C62 10 82 18 90 36 C76 38 66 46 58 56 C56 48 54 36 50 24 Z" fill="url(#ravenDark)" stroke="url(#ravenGold)" stroke-width="1.5"/>
+  <!-- Body and Tail -->
+  <path d="M46 34 L54 34 L52 74 L48 74 Z" fill="url(#ravenDark)" stroke="url(#ravenGold)" stroke-width="1.5"/>
+  <!-- Raven Head and Third Eye -->
+  <circle cx="50" cy="26" r="6" fill="url(#ravenDark)" stroke="url(#ravenGold)" stroke-width="1.5"/>
+  <circle cx="50" cy="22" r="2" fill="#ef4444"/>
+  <!-- Sealed Parchment in Talons -->
+  <rect x="42" y="74" width="16" height="8" rx="2" fill="url(#ravenGold)" stroke="#1a0f05" stroke-width="1.5"/>
+  <circle cx="50" cy="78" r="2.5" fill="#8b1c14"/>
+</svg>

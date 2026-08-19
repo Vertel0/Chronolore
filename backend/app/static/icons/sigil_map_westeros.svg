@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="goldGrad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#fff5c0"/>
+      <stop offset="40%" stop-color="#e5be49"/>
+      <stop offset="80%" stop-color="#8c6218"/>
+      <stop offset="100%" stop-color="#422505"/>
+    </radialGradient>
+    <radialGradient id="ironGrad" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#8a9ba8"/>
+      <stop offset="50%" stop-color="#3a4854"/>
+      <stop offset="100%" stop-color="#141c22"/>
+    </radialGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M50 5 L88 20 L88 55 C88 78 50 95 50 95 C50 95 12 78 12 55 L12 20 Z" fill="url(#ironGrad)" stroke="url(#goldGrad)" stroke-width="4" filter="drop-shadow(0 4px 6px rgba(0,0,0,0.8))"/>
+  <!-- Inner Crossed Broadswords -->
+  <path d="M26 24 L74 72 M74 24 L26 72" stroke="url(#goldGrad)" stroke-width="3.5" stroke-linecap="round"/>
+  <!-- Center Direwolf & Dragon Crest Crown -->
+  <path d="M38 52 L50 36 L62 52 L56 66 L44 66 Z" fill="url(#goldGrad)" stroke="#1a0f05" stroke-width="1.5"/>
+  <circle cx="50" cy="36" r="3" fill="#fff"/>
+  <circle cx="38" cy="52" r="2.5" fill="#8b1c14"/>
+  <circle cx="62" cy="52" r="2.5" fill="#8b1c14"/>
+</svg>

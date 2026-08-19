@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="emeraldGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="40%" stop-color="#34d399"/>
+      <stop offset="80%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#022c22"/>
+    </radialGradient>
+    <radialGradient id="bladeGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="80%" stop-color="#c59b27"/>
+      <stop offset="100%" stop-color="#451a03"/>
+    </radialGradient>
+  </defs>
+  <!-- Upright Valyrian Broadsword -->
+  <path d="M50 12 L56 22 L54 68 L46 68 L44 22 Z" fill="#e2e8f0" stroke="url(#bladeGold)" stroke-width="2"/>
+  <!-- Full-length fuller groove -->
+  <line x1="50" y1="18" x2="50" y2="64" stroke="#475569" stroke-width="1.5"/>
+  <!-- Crossguard -->
+  <path d="M28 68 L72 68 L70 74 L30 74 Z" fill="url(#bladeGold)" stroke="#1a0f05" stroke-width="2"/>
+  <!-- Hilt & Pommel -->
+  <rect x="47" y="74" width="6" height="14" fill="#334155" stroke="url(#bladeGold)" stroke-width="1.5"/>
+  <circle cx="50" cy="92" r="5" fill="url(#bladeGold)" stroke="#1a0f05" stroke-width="2"/>
+  <!-- Magic Radiant Runes -->
+  <circle cx="28" cy="45" r="3" fill="#34d399"/>
+  <circle cx="72" cy="45" r="3" fill="#34d399"/>
+</svg>

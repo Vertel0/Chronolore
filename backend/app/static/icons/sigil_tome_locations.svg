@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <defs>
+    <radialGradient id="sapphireGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="40%" stop-color="#38bdf8"/>
+      <stop offset="80%" stop-color="#0369a1"/>
+      <stop offset="100%" stop-color="#082f49"/>
+    </radialGradient>
+    <radialGradient id="towerGold" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="40%" stop-color="#fef08a"/>
+      <stop offset="80%" stop-color="#c59b27"/>
+      <stop offset="100%" stop-color="#663d0c"/>
+    </radialGradient>
+  </defs>
+  <!-- Castle Battlements & Citadel Spire -->
+  <path d="M25 82 L75 82 L70 50 L30 50 Z" fill="url(#towerGold)" stroke="#1a0f05" stroke-width="2"/>
+  <path d="M36 50 L36 32 L64 32 L64 50 Z" fill="url(#towerGold)" stroke="#1a0f05" stroke-width="2"/>
+  <path d="M42 32 L50 14 L58 32 Z" fill="url(#towerGold)" stroke="#1a0f05" stroke-width="2"/>
+  <!-- Fortress Gate -->
+  <path d="M44 82 L44 66 C44 60 56 60 56 66 L56 82 Z" fill="#140a04"/>
+  <!-- Battlements notches -->
+  <rect x="28" y="44" width="8" height="6" fill="url(#towerGold)" stroke="#1a0f05" stroke-width="1.5"/>
+  <rect x="64" y="44" width="8" height="6" fill="url(#towerGold)" stroke="#1a0f05" stroke-width="1.5"/>
+  <circle cx="50" cy="14" r="3" fill="#fff"/>
+</svg>

@@ -1,0 +1,4405 @@
+[
+  {
+    "id": "got_jaime",
+    "work_id": "got",
+    "name": "Джейме Ланнистер (Jaime Lannister)",
+    "type": "character",
+    "avatar_url": "🦁"
+  },
+  {
+    "id": "got_cersei",
+    "work_id": "got",
+    "name": "Серсея Ланнистер (Cersei Lannister)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_bran",
+    "work_id": "got",
+    "name": "Бран Старк (Bran Stark)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_ned_stark",
+    "work_id": "got",
+    "name": "Эддард (Нед) Старк (Ned Stark)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_jon_snow",
+    "work_id": "got",
+    "name": "Джон Сноу (Jon Snow)",
+    "type": "character",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_daenerys",
+    "work_id": "got",
+    "name": "Дейенерис Таргариен (Daenerys Targaryen)",
+    "type": "character",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_viserys",
+    "work_id": "got",
+    "name": "Визерис Таргариен (Viserys Targaryen)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_khal_drogo",
+    "work_id": "got",
+    "name": "Кхал Дрого (Khal Drogo)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_tyrion",
+    "work_id": "got",
+    "name": "Тирион Ланнистер (Tyrion Lannister)",
+    "type": "character",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_robert",
+    "work_id": "got",
+    "name": "Роберт Баратеон (Robert Baratheon)",
+    "type": "character",
+    "avatar_url": "🦌"
+  },
+  {
+    "id": "got_catelyn",
+    "work_id": "got",
+    "name": "Кейтилин Старк (Catelyn Stark)",
+    "type": "character",
+    "avatar_url": "🐟"
+  },
+  {
+    "id": "got_arya",
+    "work_id": "got",
+    "name": "Арья Старк (Arya Stark)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_sansa",
+    "work_id": "got",
+    "name": "Санса Старк (Sansa Stark)",
+    "type": "character",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_robb",
+    "work_id": "got",
+    "name": "Робб Старк (Robb Stark)",
+    "type": "character",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_joffrey",
+    "work_id": "got",
+    "name": "Джоффри Баратеон (Joffrey Baratheon)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_jorah",
+    "work_id": "got",
+    "name": "Сир Джорах Мормонт (Jorah Mormont)",
+    "type": "character",
+    "avatar_url": "🐻"
+  },
+  {
+    "id": "got_benjen",
+    "work_id": "got",
+    "name": "Бенджен Старк (Benjen Stark)",
+    "type": "character",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_theon",
+    "work_id": "got",
+    "name": "Теон Грейджой (Theon Greyjoy)",
+    "type": "character",
+    "avatar_url": "🦑"
+  },
+  {
+    "id": "got_night_king",
+    "work_id": "got",
+    "name": "Король Ночи / Белые Ходоки (White Walkers)",
+    "type": "character",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_illyrio",
+    "work_id": "got",
+    "name": "Магистр Иллирио Мопатис (Illyrio Mopatis)",
+    "type": "character",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_will",
+    "work_id": "got",
+    "name": "Уилл (Разведчик Ночного Дозора)",
+    "type": "character",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_waymar_royce",
+    "work_id": "got",
+    "name": "Сир Уэймар Ройс (Командир разведчиков)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_luwin",
+    "work_id": "got",
+    "name": "Мейстер Лювин (Maester Luwin)",
+    "type": "character",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_rodrik_cassel",
+    "work_id": "got",
+    "name": "Сир Родрик Кассель (Мастер над оружием)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_jory_cassel",
+    "work_id": "got",
+    "name": "Джори Кассель (Капитан гвардии)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_rickon",
+    "work_id": "got",
+    "name": "Рикон Старк (Rickon Stark)",
+    "type": "character",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_lysa_arryn",
+    "work_id": "got",
+    "name": "Леди Лиза Аррен (Вдова Десницы)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_sandor_clegane",
+    "work_id": "got",
+    "name": "Сандор Клиган / Пёс (The Hound)",
+    "type": "character",
+    "avatar_url": "🐕"
+  },
+  {
+    "id": "got_sword_ice",
+    "work_id": "got",
+    "name": "Меч «Лёд» (Фамильный двуручник Старков из валирийской стали)",
+    "type": "artifact",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_dragon_eggs",
+    "work_id": "got",
+    "name": "Три окаменевших драконьих яйца из Края Теней за Асшаем",
+    "type": "artifact",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_wolf_ghost",
+    "work_id": "got",
+    "name": "Лютоволк Призрак (Белый альбинос с красными глазами)",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_wolf_summer",
+    "work_id": "got",
+    "name": "Лютоволк Лето (Дымчато-серый волчонок Брана)",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_wolf_nymeria",
+    "work_id": "got",
+    "name": "Лютоволчица Нимерия (Волчонок Арьи)",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_wolf_lady",
+    "work_id": "got",
+    "name": "Лютоволчица Леди (Кроткая волчица Сансы)",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_doreah",
+    "work_id": "got",
+    "name": "Дорея (Служанка из Лиса)",
+    "type": "character",
+    "avatar_url": "🌺"
+  },
+  {
+    "id": "got_jhiqui",
+    "work_id": "got",
+    "name": "Чжихи (Служанка-дотракийка)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_ilyn_payne",
+    "work_id": "got",
+    "name": "Сир Илин Пейн (Королевский палач)",
+    "type": "character",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_kingsroad",
+    "work_id": "got",
+    "name": "Королевский Тракт (The Kingsroad)",
+    "type": "location",
+    "avatar_url": "🛣️"
+  },
+  {
+    "id": "got_dothraki_sea",
+    "work_id": "got",
+    "name": "Дотракийское Травяное Море (Dothraki Sea)",
+    "type": "location",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_needle",
+    "work_id": "got",
+    "name": "Меч «Игла» (Браавосский клинок Арьи Старк)",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_valyrian_dagger",
+    "work_id": "got",
+    "name": "Кинжал из валирийской стали с рукоятью из кости дракона",
+    "type": "weapon",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_petyr_baelish",
+    "work_id": "got",
+    "name": "Петир Бейлиш / Мизинец (Petyr Baelish)",
+    "type": "character",
+    "avatar_url": "🕊️"
+  },
+  {
+    "id": "got_varys",
+    "work_id": "got",
+    "name": "Лорд Варис / Паук (Lord Varys)",
+    "type": "character",
+    "avatar_url": "🕷️"
+  },
+  {
+    "id": "got_syrio_forel",
+    "work_id": "got",
+    "name": "Сирио Форель (Первый меч Браавоса)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_jeor_mormont",
+    "work_id": "got",
+    "name": "Джиор Мормонт (Старый Медведь)",
+    "type": "character",
+    "avatar_url": "🐻"
+  },
+  {
+    "id": "got_maester_aemon",
+    "work_id": "got",
+    "name": "Мейстер Эймон (Эймон Таргариен)",
+    "type": "character",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_alliser_thorne",
+    "work_id": "got",
+    "name": "Сир Аллисер Торн (Мастер над оружием Дозора)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_barristan",
+    "work_id": "got",
+    "name": "Сир Барристан Селми (Лорд-командующий гвардии)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_pycelle",
+    "work_id": "got",
+    "name": "Великий мейстер Пицель (Grand Maester Pycelle)",
+    "type": "character",
+    "avatar_url": "👴"
+  },
+  {
+    "id": "got_renly",
+    "work_id": "got",
+    "name": "Ренли Баратеон (Мастер над законами)",
+    "type": "character",
+    "avatar_url": "🦌"
+  },
+  {
+    "id": "got_yoren",
+    "work_id": "got",
+    "name": "Йорен (Вербовщик Ночного Дозора)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_old_nan",
+    "work_id": "got",
+    "name": "Старая Нэн (Сказительница Винтерфелла)",
+    "type": "character",
+    "avatar_url": "👵"
+  },
+  {
+    "id": "got_grenn",
+    "work_id": "got",
+    "name": "Гренн (Рекрут Ночного Дозора)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_rakharo",
+    "work_id": "got",
+    "name": "Ракхаро (Кровный всадник)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_wooden_sword",
+    "work_id": "got",
+    "name": "Деревянный тренировочный меч Сирио Фореля",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_samwell",
+    "work_id": "got",
+    "name": "Сэмвелл Тарли (Samwell Tarly)",
+    "type": "character",
+    "avatar_url": "📚"
+  },
+  {
+    "id": "got_gendry",
+    "work_id": "got",
+    "name": "Джендри (Gendry - бастард короля)",
+    "type": "character",
+    "avatar_url": "🔨"
+  },
+  {
+    "id": "got_bronn",
+    "work_id": "got",
+    "name": "Бронн (Bronn - наемник)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_gregor_clegane",
+    "work_id": "got",
+    "name": "Григор Клиган / Гора (The Mountain)",
+    "type": "character",
+    "avatar_url": "⛰️"
+  },
+  {
+    "id": "got_loras_tyrell",
+    "work_id": "got",
+    "name": "Сир Лорас Тирелл (Рыцарь Цветов)",
+    "type": "character",
+    "avatar_url": "🌹"
+  },
+  {
+    "id": "got_janos_slynt",
+    "work_id": "got",
+    "name": "Янос Слинт (Командир Золотых Плащей)",
+    "type": "character",
+    "avatar_url": "🪙"
+  },
+  {
+    "id": "got_vaes_dothrak",
+    "work_id": "got",
+    "name": "Ваэс Дотрак и Ворота Коней (Vaes Dothrak)",
+    "type": "location",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_crossroads_inn",
+    "work_id": "got",
+    "name": "Гостиница на Перекрестке (Crossroads Inn)",
+    "type": "location",
+    "avatar_url": "🍺"
+  },
+  {
+    "id": "got_genealogy_book",
+    "work_id": "got",
+    "name": "Фолиант великих домов мейстера Маллеона",
+    "type": "artifact",
+    "avatar_url": "📖"
+  },
+  {
+    "id": "got_bull_helmet",
+    "work_id": "got",
+    "name": "Стальной шлем в виде головы быка (работа Джендри)",
+    "type": "artifact",
+    "avatar_url": "🐂"
+  },
+  {
+    "id": "got_bran_saddle",
+    "work_id": "got",
+    "name": "Чертежи особого седла для Брана Старка",
+    "type": "artifact",
+    "avatar_url": "🏇"
+  },
+  {
+    "id": "got_robin_arryn",
+    "work_id": "got",
+    "name": "Робин Аррен / Сладкий Роберт (Lord of the Eyrie)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_eyrie",
+    "work_id": "got",
+    "name": "Орлиное Гнездо и Высокий Чертог (The Eyrie)",
+    "type": "location",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_sky_cells",
+    "work_id": "got",
+    "name": "Небесные Камеры Орлиного Гнезда (Sky Cells)",
+    "type": "location",
+    "avatar_url": "🕳️"
+  },
+  {
+    "id": "got_red_keep_dungeons",
+    "work_id": "got",
+    "name": "Подземелья Красного Замка с черепами драконов",
+    "type": "location",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_balerion_skull",
+    "work_id": "got",
+    "name": "Череп Балериона Черного Ужаса в подземелье",
+    "type": "artifact",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_tears_of_lys",
+    "work_id": "got",
+    "name": "Яд «Слезы Лиса» (Орудие убийства Джона Аррена)",
+    "type": "artifact",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_osha",
+    "work_id": "got",
+    "name": "Оша (Одичалая из Зачарованного Леса)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_hodor",
+    "work_id": "got",
+    "name": "Ходор / Уилис (Конюх Винтерфелла)",
+    "type": "character",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_beric_dondarrion",
+    "work_id": "got",
+    "name": "Лорд Берик Дондаррион (Лорд Черного Приюта)",
+    "type": "character",
+    "avatar_url": "⚡"
+  },
+  {
+    "id": "got_vardis_egen",
+    "work_id": "got",
+    "name": "Сир Вардис Эген (Капитан гвардии Арренов)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_high_hall_eyrie",
+    "work_id": "got",
+    "name": "Высокий Чертог Арренов и Лунная Дверь",
+    "type": "location",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_wolfswood",
+    "work_id": "got",
+    "name": "Волчий Лес (Wolfswood)",
+    "type": "location",
+    "avatar_url": "🌲"
+  },
+  {
+    "id": "got_dosh_khaleen_temple",
+    "work_id": "got",
+    "name": "Храм Дош Кхалин под Матерью Гор в Ваэс Дотрак",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_moon_door",
+    "work_id": "got",
+    "name": "Лунная Дверь Орлиного Гнезда (Moon Door)",
+    "type": "artifact",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_molten_gold_crown",
+    "work_id": "got",
+    "name": "Котел с расплавленным золотом («Золотая корона»)",
+    "type": "artifact",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_stallion_heart",
+    "work_id": "got",
+    "name": "Сырое сердце жеребца (Ритуал плодородия Дош Кхалин)",
+    "type": "artifact",
+    "avatar_url": "🥩"
+  },
+  {
+    "id": "got_joffrey_necklace",
+    "work_id": "got",
+    "name": "Золотое ожерелье с гербом Ланнистеров (подарок Сансе)",
+    "type": "artifact",
+    "avatar_url": "📿"
+  },
+  {
+    "id": "got_tywin",
+    "work_id": "got",
+    "name": "Лорд Тайвин Ланнистер (Глава дома Ланнистеров)",
+    "type": "character",
+    "avatar_url": "🦁"
+  },
+  {
+    "id": "got_wineseller_assassin",
+    "work_id": "got",
+    "name": "Торговец вином (Подосланный наемник-отравитель)",
+    "type": "character",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_lannister_war_camp",
+    "work_id": "got",
+    "name": "Военный лагерь Тайвина Ланнистера в Речных Землях",
+    "type": "location",
+    "avatar_url": "⛺"
+  },
+  {
+    "id": "got_haunted_forest_heart_tree",
+    "work_id": "got",
+    "name": "Чардрево в Зачарованном Лесу (Место клятвы)",
+    "type": "location",
+    "avatar_url": "🌳"
+  },
+  {
+    "id": "got_red_keep_godswood",
+    "work_id": "got",
+    "name": "Богороща Красного Замка (Встреча Неда и Серсеи)",
+    "type": "location",
+    "avatar_url": "🌳"
+  },
+  {
+    "id": "got_robert_will",
+    "work_id": "got",
+    "name": "Королевское завещание и грамота короля Роберта",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_poisoned_wine_cask",
+    "work_id": "got",
+    "name": "Бочонок отравленного вина из Арбора",
+    "type": "artifact",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_severed_hand",
+    "work_id": "got",
+    "name": "Отрезанная почерневшая человеческая рука вихта",
+    "type": "artifact",
+    "avatar_url": "🖐️"
+  },
+  {
+    "id": "got_greatjon_umber",
+    "work_id": "got",
+    "name": "Джон Амбер / Большой Джон (Greatjon Umber)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_shagga",
+    "work_id": "got",
+    "name": "Шагга, сын Дольфа (Вождь каменных ворон)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_mirri_maz_duur",
+    "work_id": "got",
+    "name": "Мирри Маз Дуур (Мейга и жрица Великого Пастыря)",
+    "type": "character",
+    "avatar_url": "🧙‍♀️"
+  },
+  {
+    "id": "got_black_cells_red_keep",
+    "work_id": "got",
+    "name": "Черные Камеры подземелий Красного Замка",
+    "type": "location",
+    "avatar_url": "🕳️"
+  },
+  {
+    "id": "got_lhazar_village",
+    "work_id": "got",
+    "name": "Деревня лхазарян / ягнячьего народа в Эссосе",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_the_neck_camp",
+    "work_id": "got",
+    "name": "Военный лагерь северян на Перешейке (The Neck)",
+    "type": "location",
+    "avatar_url": "⛺"
+  },
+  {
+    "id": "got_sansa_coerced_letter",
+    "work_id": "got",
+    "name": "Вынужденное письмо Сансы Старк брату Роббу",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_mormont_oil_lamp",
+    "work_id": "got",
+    "name": "Масляная лампада лорда-командующего Мормонта",
+    "type": "artifact",
+    "avatar_url": "🪔"
+  },
+  {
+    "id": "got_walder_frey",
+    "work_id": "got",
+    "name": "Лорд Уолдер Фрей (Лорд Переправы и Близнецов)",
+    "type": "character",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_shae",
+    "work_id": "got",
+    "name": "Шая (Shae - куртизанка)",
+    "type": "character",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_great_sept_baelor",
+    "work_id": "got",
+    "name": "Великая Септа Бейлора (Great Sept of Baelor)",
+    "type": "location",
+    "avatar_url": "⛪"
+  },
+  {
+    "id": "got_the_twins",
+    "work_id": "got",
+    "name": "Замок Близнецы (The Twins - Переправа дома Фреев)",
+    "type": "location",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_whispering_wood",
+    "work_id": "got",
+    "name": "Шепчущий Лес (Whispering Wood)",
+    "type": "location",
+    "avatar_url": "🌲"
+  },
+  {
+    "id": "got_longclaw",
+    "work_id": "got",
+    "name": "Меч «Длинный Коготь» (Валирийский полуторник Дома Мормонтов)",
+    "type": "artifact",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_dragons",
+    "work_id": "got",
+    "name": "Три живых дракона (Дрогон, Рейгаль, Визерион)",
+    "type": "character",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_drogo_funeral_pyre",
+    "work_id": "got",
+    "name": "Погребальный костер Кхала Дрого в пустыне",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_red_keep_battlements",
+    "work_id": "got",
+    "name": "Зубчатые стены Красного Замка с пиками голов",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_ned_severed_head",
+    "work_id": "got",
+    "name": "Отрубленная засмоленная голова лорда Эддарда Старка",
+    "type": "artifact",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_stannis",
+    "work_id": "got",
+    "name": "Станнис Баратеон (Законный Король Вестероса)",
+    "type": "character",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_melisandre",
+    "work_id": "got",
+    "name": "Мелисандра / Красная Жрица (Красная Женщина)",
+    "type": "character",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_davos",
+    "work_id": "got",
+    "name": "Давос Сиворт (Луковый Рыцарь)",
+    "type": "character",
+    "avatar_url": "🧅"
+  },
+  {
+    "id": "got_cressen",
+    "work_id": "got",
+    "name": "Мейстер Крессен (Мейстер Драконьего Камня)",
+    "type": "character",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_dontos",
+    "work_id": "got",
+    "name": "Сир Донтос Холлард (Шут короля)",
+    "type": "character",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_craster",
+    "work_id": "got",
+    "name": "Крастер (Одичалый из Зачарованного Леса)",
+    "type": "character",
+    "avatar_url": "🏚️"
+  },
+  {
+    "id": "got_dragonstone",
+    "work_id": "got",
+    "name": "Драконий Камень (Dragonstone)",
+    "type": "location",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_red_waste",
+    "work_id": "got",
+    "name": "Красная Пустошь (Red Waste)",
+    "type": "location",
+    "avatar_url": "🏜️"
+  },
+  {
+    "id": "got_craster_keep",
+    "work_id": "got",
+    "name": "Усадьба Крастера (Craster's Keep)",
+    "type": "location",
+    "avatar_url": "🏚️"
+  },
+  {
+    "id": "got_red_comet",
+    "work_id": "got",
+    "name": "Красная Комета на небесах (Кровавая звезда)",
+    "type": "artifact",
+    "avatar_url": "☄️"
+  },
+  {
+    "id": "got_lightbringer",
+    "work_id": "got",
+    "name": "Пылающий меч «Светозарный» Станниса Баратеона",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_stannis_letter",
+    "work_id": "got",
+    "name": "Прокламация Станниса о бастардстве Джоффри",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_strangler_poison",
+    "work_id": "got",
+    "name": "Яд «Душитель» (Кристаллы Крессена)",
+    "type": "artifact",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_balon_greyjoy",
+    "work_id": "got",
+    "name": "Бейлон Грейджой (Лорд-Жнец Пайка)",
+    "type": "character",
+    "avatar_url": "🦑"
+  },
+  {
+    "id": "got_yara_greyjoy",
+    "work_id": "got",
+    "name": "Яра Грейджой (Капитан «Черного Ветра»)",
+    "type": "character",
+    "avatar_url": "🦑"
+  },
+  {
+    "id": "got_jaqen",
+    "work_id": "got",
+    "name": "Якен Хгар (Безликий из Браавоса)",
+    "type": "character",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_gilly",
+    "work_id": "got",
+    "name": "Лилли / Джилли (Дочь и жена Крастера)",
+    "type": "character",
+    "avatar_url": "🌸"
+  },
+  {
+    "id": "got_pyke_castle",
+    "work_id": "got",
+    "name": "Замок Пайк на Железных Островах (Pyke)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_iron_price",
+    "work_id": "got",
+    "name": "Железная цена (Обычай Железнорожденных)",
+    "type": "artifact",
+    "avatar_url": "🦑"
+  },
+  {
+    "id": "got_rakharo_severed_head",
+    "work_id": "got",
+    "name": "Отрубленная голова и коса Ракхаро в переметной суме",
+    "type": "artifact",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_brienne",
+    "work_id": "got",
+    "name": "Бриенна Тарт (Brienne of Tarth)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_margaery",
+    "work_id": "got",
+    "name": "Маргери Тирелл (Margaery Tyrell)",
+    "type": "character",
+    "avatar_url": "🌹"
+  },
+  {
+    "id": "got_polliver",
+    "work_id": "got",
+    "name": "Полливер (Латник Ланнистеров)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_renly_camp_bitterbridge",
+    "work_id": "got",
+    "name": "Военный лагерь Ренли Баратеоном под Горьким Мостом",
+    "type": "location",
+    "avatar_url": "⛺"
+  },
+  {
+    "id": "got_ruined_holdfast",
+    "work_id": "got",
+    "name": "Сгоревшая сторожка на Королевском Тракте (Бой Йорена)",
+    "type": "location",
+    "avatar_url": "🏚️"
+  },
+  {
+    "id": "got_drowned_god_blessing",
+    "work_id": "got",
+    "name": "Крещение Утонувшего Бога («То, что мертво, умереть не может»)",
+    "type": "artifact",
+    "avatar_url": "🌊"
+  },
+  {
+    "id": "got_mother_thimble",
+    "work_id": "got",
+    "name": "Серебряный наперсток матери Сэмвелла Тарли",
+    "type": "artifact",
+    "avatar_url": "🪡"
+  },
+  {
+    "id": "got_talisa",
+    "work_id": "got",
+    "name": "Талиса Мэйгир (Талиса из Волантиса - лекарь)",
+    "type": "character",
+    "avatar_url": "🌿"
+  },
+  {
+    "id": "got_xaro",
+    "work_id": "got",
+    "name": "Ксаро Ксоан Даксос (Купеческий принц Кварта)",
+    "type": "character",
+    "avatar_url": "💰"
+  },
+  {
+    "id": "got_pyat_pree",
+    "work_id": "got",
+    "name": "Пиат Прей (Колдун из Дома Бессмертных)",
+    "type": "character",
+    "avatar_url": "🔮"
+  },
+  {
+    "id": "got_quaithe",
+    "work_id": "got",
+    "name": "Куэйти в лаковой маске (Заклинательница теней)",
+    "type": "character",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_qarth_gates",
+    "work_id": "got",
+    "name": "Великие Врата Кварта и Сад Костей",
+    "type": "location",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_harrenhal_ruins",
+    "work_id": "got",
+    "name": "Оплавленные руины Харренхолла (Harrenhal)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_sumai_blood_oath",
+    "work_id": "got",
+    "name": "Клятва Сумай (Древний кровавый обет Кварта)",
+    "type": "artifact",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_arya_kill_list",
+    "work_id": "got",
+    "name": "Список смертников Арьи Старк (Молитва мести)",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_ned_bones",
+    "work_id": "got",
+    "name": "Останки и кости лорда Эддарда Старка в ларце",
+    "type": "artifact",
+    "avatar_url": "⚰️"
+  },
+  {
+    "id": "got_qhorin",
+    "work_id": "got",
+    "name": "Куорен Полурукий (Qhorin Halfhand - легендарный разведчик)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_hallyne",
+    "work_id": "got",
+    "name": "Галлин Пиромант (Мудрость Гильдии Алхимиков)",
+    "type": "character",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_fist_of_first_men",
+    "work_id": "got",
+    "name": "Кулак Первых Людей (Fist of the First Men)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_alchemist_vaults",
+    "work_id": "got",
+    "name": "Подземные хранилища Гильдии Алхимиков",
+    "type": "location",
+    "avatar_url": "🟢"
+  },
+  {
+    "id": "got_torrhens_square",
+    "work_id": "got",
+    "name": "Торрхенов Удел (Torrhen's Square)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_wildfire_stockpile",
+    "work_id": "got",
+    "name": "Запасы Дикого Огня Гильдии Алхимиков",
+    "type": "artifact",
+    "avatar_url": "🟢"
+  },
+  {
+    "id": "got_three_deaths_debt",
+    "work_id": "got",
+    "name": "Долг трех смертей Якена Хгара («Человек платит долги»)",
+    "type": "artifact",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_ygritte",
+    "work_id": "got",
+    "name": "Игритт (Одичалая «поцелованная огнем»)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_ramsay_snow",
+    "work_id": "got",
+    "name": "Рамси Сноу (Бастард Болтона из Дредфорта)",
+    "type": "character",
+    "avatar_url": "🐕"
+  },
+  {
+    "id": "got_frostfangs",
+    "work_id": "got",
+    "name": "Клыки Мороза за Стеной (Frostfangs)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_kings_landing_riot_streets",
+    "work_id": "got",
+    "name": "Улицы бунта в Королевской Гавани",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_great_keep_winterfell",
+    "work_id": "got",
+    "name": "Главный двор захваченного Винтерфелла",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_amory_lorch_dart",
+    "work_id": "got",
+    "name": "Отравленный дротик Якена Хгара",
+    "type": "artifact",
+    "avatar_url": "🎯"
+  },
+  {
+    "id": "got_dragon_theft_box",
+    "work_id": "got",
+    "name": "Окованный сундук похитителей драконов",
+    "type": "artifact",
+    "avatar_url": "📦"
+  },
+  {
+    "id": "got_rickard_karstark",
+    "work_id": "got",
+    "name": "Лорд Рикард Карстарк (Лорд Кархолда)",
+    "type": "character",
+    "avatar_url": "☀️"
+  },
+  {
+    "id": "got_torrhen_karstark",
+    "work_id": "got",
+    "name": "Торрхен Карстарк (Сын лорда Карстарка)",
+    "type": "character",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_shepherd_farm",
+    "work_id": "got",
+    "name": "Ферма пастуха у Винтерфелла",
+    "type": "location",
+    "avatar_url": "🌾"
+  },
+  {
+    "id": "got_thirteen_council_hall",
+    "work_id": "got",
+    "name": "Зал Совета Тринадцати в Кварте",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_charred_orphan_bodies",
+    "work_id": "got",
+    "name": "Сожженные дотла тела двух мальчиков-сирот",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_bloody_bedsheets_sansa",
+    "work_id": "got",
+    "name": "Окровавленные простыни взросления Сансы Старк",
+    "type": "artifact",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_winterfell_crypts_refuge",
+    "work_id": "got",
+    "name": "Усыпальница крипты Винтерфелла (Укрытие принцев)",
+    "type": "location",
+    "avatar_url": "🪦"
+  },
+  {
+    "id": "got_red_fork_river",
+    "work_id": "got",
+    "name": "Река Красный Зубец (Побег Джейме и Бриенны)",
+    "type": "location",
+    "avatar_url": "🛶"
+  },
+  {
+    "id": "got_dragonglass_cache",
+    "work_id": "got",
+    "name": "Тайник с кинжалами из Драконьего Стекла (Обсидиан)",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_jaqen_name_threat",
+    "work_id": "got",
+    "name": "Третье имя — шантаж Якена Хгара собственным именем",
+    "type": "artifact",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_podrick",
+    "work_id": "got",
+    "name": "Подрик Пейн (Podrick Payne - верный оруженосец)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_mandon_moore",
+    "work_id": "got",
+    "name": "Сир Мэндон Мур (Рыцарь Королевской гвардии)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_mud_gate",
+    "work_id": "got",
+    "name": "Грязные Врата Королевской Гавани (Mud Gate)",
+    "type": "location",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_wildfire_trap_ship",
+    "work_id": "got",
+    "name": "Корабль-брандер с Диким Огнем в Черноводной",
+    "type": "artifact",
+    "avatar_url": "🟢"
+  },
+  {
+    "id": "got_essence_of_nightshade",
+    "work_id": "got",
+    "name": "Флакон с эссенцией ночной тени (Смертельный яд)",
+    "type": "artifact",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_renly_ghost_armor",
+    "work_id": "got",
+    "name": "Зеленые доспехи Ренли Баратеона на Лорасе Тирелле",
+    "type": "artifact",
+    "avatar_url": "🦌"
+  },
+  {
+    "id": "got_white_walker_horseman",
+    "work_id": "got",
+    "name": "Белый Ходок-всадник (Командир армии мертвых)",
+    "type": "character",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_house_of_undying",
+    "work_id": "got",
+    "name": "Дом Бессмертных в Кварте (House of the Undying)",
+    "type": "location",
+    "avatar_url": "🔮"
+  },
+  {
+    "id": "got_ruined_winterfell",
+    "work_id": "got",
+    "name": "Сожженный и разоренный замок Винтерфелл",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_mance_wildling_camp",
+    "work_id": "got",
+    "name": "Лагерь 100-тысячной армии Манса Налетчика",
+    "type": "location",
+    "avatar_url": "🏕️"
+  },
+  {
+    "id": "got_iron_coin_braavos",
+    "work_id": "got",
+    "name": "Железная монета Безликих Браавоса («Валар Моргулис»)",
+    "type": "artifact",
+    "avatar_url": "🪙"
+  },
+  {
+    "id": "got_three_horn_blasts",
+    "work_id": "got",
+    "name": "Три сигнала рога Ночного Дозора (Белые Ходоки)",
+    "type": "artifact",
+    "avatar_url": "📯"
+  },
+  {
+    "id": "got_empty_valyrian_vault",
+    "work_id": "got",
+    "name": "Пустая валирийская сокровищница Ксаро (Гробница)",
+    "type": "artifact",
+    "avatar_url": "🗝️"
+  },
+  {
+    "id": "got_mance_rayder",
+    "work_id": "got",
+    "name": "Манс Налетчик (Король-за-Стеной)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_tormund",
+    "work_id": "got",
+    "name": "Тормунд Великанья Смерть (Tormund Giantsbane)",
+    "type": "character",
+    "avatar_url": "🧔"
+  },
+  {
+    "id": "got_kraznys",
+    "work_id": "got",
+    "name": "Кразнис мо Наклоз (Работорговец Астапора)",
+    "type": "character",
+    "avatar_url": "🏺"
+  },
+  {
+    "id": "got_missandei",
+    "work_id": "got",
+    "name": "Миссандея из Наата (Missandei - рабыня-переводчица)",
+    "type": "character",
+    "avatar_url": "🌸"
+  },
+  {
+    "id": "got_unsullied_army",
+    "work_id": "got",
+    "name": "Безупречные Астапора (Легион рабов-воинов)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_qyburn",
+    "work_id": "got",
+    "name": "Квиберн (Лишенный цепи мейстер)",
+    "type": "character",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_astapor",
+    "work_id": "got",
+    "name": "Астапор (Astapor)",
+    "type": "location",
+    "avatar_url": "🧱"
+  },
+  {
+    "id": "got_walk_of_punishment",
+    "work_id": "got",
+    "name": "Аллея Наказаний в Астапоре (Walk of Punishment)",
+    "type": "location",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_manticore_trap",
+    "work_id": "got",
+    "name": "Шкатулка-ловушка с ядовитой мантикорой",
+    "type": "artifact",
+    "avatar_url": "🦂"
+  },
+  {
+    "id": "got_barristan_sword_oath",
+    "work_id": "got",
+    "name": "Рыцарская присяга сира Барристана Селми",
+    "type": "artifact",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_olenna_tyrell",
+    "work_id": "got",
+    "name": "Леди Оленна Тирелл / Королева Шипов (Queen of Thorns)",
+    "type": "character",
+    "avatar_url": "🌹"
+  },
+  {
+    "id": "got_jojen_reed",
+    "work_id": "got",
+    "name": "Жойен Рид (Jojen Reed - зеленовидец)",
+    "type": "character",
+    "avatar_url": "🐸"
+  },
+  {
+    "id": "got_meera_reed",
+    "work_id": "got",
+    "name": "Мира Рид (Meera Reed - воительница Озерного Дома)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_thoros_of_myr",
+    "work_id": "got",
+    "name": "Торос из Мира (Красный жрец Братства Без Знамен)",
+    "type": "character",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_locke",
+    "work_id": "got",
+    "name": "Локк (Начальник охотников Дома Болтонов)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_inn_kneeling_man",
+    "work_id": "got",
+    "name": "Гостиница «Коленопреклоненный» в Речных Землях",
+    "type": "location",
+    "avatar_url": "🍺"
+  },
+  {
+    "id": "got_dreadfort_dungeons",
+    "work_id": "got",
+    "name": "Пыточные застенки Дредфорта",
+    "type": "location",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_riverlands_stone_bridge",
+    "work_id": "got",
+    "name": "Каменный мост через реку (Дуэль Джейме и Бриенны)",
+    "type": "location",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_greensight_ability",
+    "work_id": "got",
+    "name": "Дар Зеленовидения (The Sight - пророческие сны)",
+    "type": "artifact",
+    "avatar_url": "👁️"
+  },
+  {
+    "id": "got_flayed_cross_dreadfort",
+    "work_id": "got",
+    "name": "Пыточный деревянный крест Дредфорта",
+    "type": "artifact",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_brynden_tully",
+    "work_id": "got",
+    "name": "Сир Бринден Талли / Черная Рыба (Blackfish)",
+    "type": "character",
+    "avatar_url": "🐟"
+  },
+  {
+    "id": "got_edmure_tully",
+    "work_id": "got",
+    "name": "Эдмур Талли (Лорд Риверрана)",
+    "type": "character",
+    "avatar_url": "🐟"
+  },
+  {
+    "id": "got_riverrun_castle",
+    "work_id": "got",
+    "name": "Замок Риверран на слиянии рек (Riverrun)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_fist_spiral_slaughter",
+    "work_id": "got",
+    "name": "Спираль из отрубленных лошадиных голов на Кулаке",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_jaime_severed_hand",
+    "work_id": "got",
+    "name": "Отрубленная правая кисть сира Джейме Ланнистера",
+    "type": "artifact",
+    "avatar_url": "🖐️"
+  },
+  {
+    "id": "got_drogon_trade_contract",
+    "work_id": "got",
+    "name": "Договор обмена дракона Дрогона на Безупречных",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_karl_tanner",
+    "work_id": "got",
+    "name": "Карл Таннер (Главарь бунтовщиков в Замке Крастера)",
+    "type": "character",
+    "avatar_url": "🔪"
+  },
+  {
+    "id": "got_plaza_of_punishment",
+    "work_id": "got",
+    "name": "Площадь Гордости и Наказаний в Астапоре",
+    "type": "location",
+    "avatar_url": "🧱"
+  },
+  {
+    "id": "got_hollow_hill_cave",
+    "work_id": "got",
+    "name": "Полый Холм (Пещера Братства Без Знамен)",
+    "type": "location",
+    "avatar_url": "🕳️"
+  },
+  {
+    "id": "got_harpy_scourge_whip",
+    "work_id": "got",
+    "name": "Золотая плеть-бич Работорговцев с головой гарпии",
+    "type": "artifact",
+    "avatar_url": "🪢"
+  },
+  {
+    "id": "got_sorcerer_wooden_crate",
+    "work_id": "got",
+    "name": "Деревянный ящик с плененным колдуном Вариса",
+    "type": "artifact",
+    "avatar_url": "📦"
+  },
+  {
+    "id": "got_grey_worm",
+    "work_id": "got",
+    "name": "Серый Червь / Торго Нудо (Командующий Безупречных)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_shireen",
+    "work_id": "got",
+    "name": "Принцесса Ширен Баратеон (Дочь короля Станниса)",
+    "type": "character",
+    "avatar_url": "📖"
+  },
+  {
+    "id": "got_thermal_cave_beyond_wall",
+    "work_id": "got",
+    "name": "Термальный грот с горячим источником за Стеной",
+    "type": "location",
+    "avatar_url": "♨️"
+  },
+  {
+    "id": "got_harrenhal_bathhouse",
+    "work_id": "got",
+    "name": "Купальня замка Харренхолл (Исповедь Цареубийцы)",
+    "type": "location",
+    "avatar_url": "🛁"
+  },
+  {
+    "id": "got_riverrun_courtyard_scaffold",
+    "work_id": "got",
+    "name": "Двор Риверрана под проливным дождем",
+    "type": "location",
+    "avatar_url": "🌧️"
+  },
+  {
+    "id": "got_beric_flaming_sword",
+    "work_id": "got",
+    "name": "Пылающий меч лорда Берика Дондарриона",
+    "type": "weapon",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_black_walder_frey",
+    "work_id": "got",
+    "name": "Черный Уолдер Фрей (Правнук лорда Фрея)",
+    "type": "character",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_lothar_frey",
+    "work_id": "got",
+    "name": "Хромой Лотар Фрей (Сын лорда Фрея)",
+    "type": "character",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_the_wall_summit",
+    "work_id": "got",
+    "name": "Ледяная вершина Стены (Высота 200 метров)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_red_keep_throne_room_ladder",
+    "work_id": "got",
+    "name": "Тронный Зал Красного Замка («Хаос — это лестница»)",
+    "type": "location",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_chaos_ladder_philosophy",
+    "work_id": "got",
+    "name": "Философия «Хаос — это лестница» лорда Бейлиша",
+    "type": "artifact",
+    "avatar_url": "🪜"
+  },
+  {
+    "id": "got_melisandre_gold_sacks",
+    "work_id": "got",
+    "name": "Два мешка золота за покупку бастарда Джендри",
+    "type": "artifact",
+    "avatar_url": "💰"
+  },
+  {
+    "id": "got_myranda",
+    "work_id": "got",
+    "name": "Миранда (Любовница и псарка Рамси)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_harrenhal_bear_pit",
+    "work_id": "got",
+    "name": "Медвежья яма в Харренхолле (Bear Pit)",
+    "type": "location",
+    "avatar_url": "🐻"
+  },
+  {
+    "id": "got_yunkai_walls",
+    "work_id": "got",
+    "name": "Желтые стены города Юнкай",
+    "type": "location",
+    "avatar_url": "🧱"
+  },
+  {
+    "id": "got_wooden_tourney_sword",
+    "work_id": "got",
+    "name": "Деревянный турнирный меч Бриенны Тарт",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_ramsay_flaying_knife",
+    "work_id": "got",
+    "name": "Изогнутый свежевальный серповидный нож Рамси",
+    "type": "artifact",
+    "avatar_url": "🔪"
+  },
+  {
+    "id": "got_daario_naharis",
+    "work_id": "got",
+    "name": "Даарио Нахарис (Капитан Младших Сыновей)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_crow_ruined_hut",
+    "work_id": "got",
+    "name": "Заброшенная хижина с чардревом и воронами за Стеной",
+    "type": "location",
+    "avatar_url": "🏚️"
+  },
+  {
+    "id": "got_dragonglass_walker_kill",
+    "work_id": "got",
+    "name": "Обсидиановый кинжал Сэма (Убийца Иных)",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_royal_blood_leeches",
+    "work_id": "got",
+    "name": "Три пиявки с королевской кровью бастарда Джендри",
+    "type": "artifact",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_severed_captains_heads",
+    "work_id": "got",
+    "name": "Две отрубленные головы капитанов Меро и Прендаля",
+    "type": "artifact",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_the_twins_banquet_hall",
+    "work_id": "got",
+    "name": "Пиршественный зал Близнецов (Красная Свадьба)",
+    "type": "location",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_queenscrown_tower",
+    "work_id": "got",
+    "name": "Круглая башня Короны Королевы в Даре",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_rains_of_castamere_song",
+    "work_id": "got",
+    "name": "Гимн Ланнистеров «Рейны из Кастамере» (Сигнал резни)",
+    "type": "artifact",
+    "avatar_url": "🎶"
+  },
+  {
+    "id": "got_bolton_hidden_mail",
+    "work_id": "got",
+    "name": "Кольчуга Русе Болтона под парадным дублетом",
+    "type": "artifact",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_lannisters_regards_dagger",
+    "work_id": "got",
+    "name": "Кинжал Болтона («Ланнистеры передают привет»)",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_nightfort_black_gate",
+    "work_id": "got",
+    "name": "Черные Врата Твердыни Ночи под Стеной",
+    "type": "location",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_yunkai_freed_plains",
+    "work_id": "got",
+    "name": "Равнины Юнкая (Триумф Матери Драконов «Миса»)",
+    "type": "location",
+    "avatar_url": "🕊️"
+  },
+  {
+    "id": "got_grey_wind_sewn_head",
+    "work_id": "got",
+    "name": "Тело Робба Старка с пришитой головой лютоволка",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_night_watch_raven_scroll",
+    "work_id": "got",
+    "name": "Письмо мейстера Эймона о приходе Белых Ходоков",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_oberyn_martell",
+    "work_id": "got",
+    "name": "Принц Оберин Мартелл / Красный Змей (Князь Дорна)",
+    "type": "character",
+    "avatar_url": "🐍"
+  },
+  {
+    "id": "got_ellaria_sand",
+    "work_id": "got",
+    "name": "Эллария Сэнд (Возлюбленная Красного Змея)",
+    "type": "character",
+    "avatar_url": "🦂"
+  },
+  {
+    "id": "got_styr_magnar_thenn",
+    "work_id": "got",
+    "name": "Стир / Магнар Теннов (Вождь каннибалов)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_meereen_milepost_road",
+    "work_id": "got",
+    "name": "Прибрежная дорога на Миэрин (163 распятых раба)",
+    "type": "location",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_inn_crossroads_tavern",
+    "work_id": "got",
+    "name": "Трактир на Перекрестке (Бойня за цыплят)",
+    "type": "location",
+    "avatar_url": "🍗"
+  },
+  {
+    "id": "got_two_valyrian_swords",
+    "work_id": "got",
+    "name": "Два меча из переплавленного клинка «Лед»",
+    "type": "artifact",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_jaime_golden_hand",
+    "work_id": "got",
+    "name": "Золотая искусственная кисть сира Джейме Ланнистера",
+    "type": "artifact",
+    "avatar_url": "🖐️"
+  },
+  {
+    "id": "got_dontos_poison_necklace",
+    "work_id": "got",
+    "name": "Хрустальное ожерелье сира Донтоса Холларда (Яд «Душитель»)",
+    "type": "artifact",
+    "avatar_url": "📿"
+  },
+  {
+    "id": "got_purple_wedding_gardens",
+    "work_id": "got",
+    "name": "Королевские сады Красного Замка (Пурпурная Свадьба)",
+    "type": "location",
+    "avatar_url": "🍇"
+  },
+  {
+    "id": "got_ancient_mountain_weirwood",
+    "work_id": "got",
+    "name": "Священное чардрево Трёхглазого Ворона на севере",
+    "type": "location",
+    "avatar_url": "🌳"
+  },
+  {
+    "id": "got_poisoned_wedding_chalice",
+    "work_id": "got",
+    "name": "Отравленный свадебный кубок короля Джоффри",
+    "type": "artifact",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_widows_wail_sword",
+    "work_id": "got",
+    "name": "Валирийский меч «Вдовий Плач» (Widow's Wail)",
+    "type": "weapon",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_straight_razor_shave",
+    "work_id": "got",
+    "name": "Опасная бритва в руках Вонючки у горла Рамси",
+    "type": "artifact",
+    "avatar_url": "🪒"
+  },
+  {
+    "id": "got_olly",
+    "work_id": "got",
+    "name": "Олли (Мальчик-сирота из разоренной деревни)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_meereen_pyramids",
+    "work_id": "got",
+    "name": "Великие пирамиды и стены Миэрина",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_blackwater_fog_galley",
+    "work_id": "got",
+    "name": "Корабль Бейлиша в тумане Черноводного залива",
+    "type": "location",
+    "avatar_url": "⛵"
+  },
+  {
+    "id": "got_broken_chains_catapult",
+    "work_id": "got",
+    "name": "Сломанные ошейники и цепи рабов в катапультах",
+    "type": "artifact",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_farmer_silver_stash",
+    "work_id": "got",
+    "name": "Кошель серебра ограбленного Псом крестьянина",
+    "type": "artifact",
+    "avatar_url": "💰"
+  },
+  {
+    "id": "got_meereen_great_pyramid",
+    "work_id": "got",
+    "name": "Великая Пирамида Миэрина (Знамя Таргариенов)",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_lands_of_always_winter_altar",
+    "work_id": "got",
+    "name": "Ледяной алтарь Земель Вечной Зимы",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_mormont_skull_chalice",
+    "work_id": "got",
+    "name": "Череп лорда-командующего Мормонта (Кубок Карла)",
+    "type": "artifact",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_white_walker_infant_transformation",
+    "work_id": "got",
+    "name": "Ледяное обращение младенца прикосновением Короля Ночи",
+    "type": "artifact",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_bloody_gate_vale",
+    "work_id": "got",
+    "name": "Кровавые Врата Долины Аррен",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_crasters_keep_ruins_fire",
+    "work_id": "got",
+    "name": "Пылающее пепелище Замка Крастера",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_hodor_broken_neck_locke",
+    "work_id": "got",
+    "name": "Сломанная Ходором шея предателя Локка",
+    "type": "artifact",
+    "avatar_url": "🦴"
+  },
+  {
+    "id": "got_empty_casterly_gold_mines",
+    "work_id": "got",
+    "name": "Иссякшие золотые рудники Западных Земель",
+    "type": "artifact",
+    "avatar_url": "⛏️"
+  },
+  {
+    "id": "got_iron_bank_braavos_hall",
+    "work_id": "got",
+    "name": "Мраморный зал Железного Банка Браавоса",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_dreadfort_kennels",
+    "work_id": "got",
+    "name": "Псарня Дредфорта (Клетка Вонючки)",
+    "type": "location",
+    "avatar_url": "🐕"
+  },
+  {
+    "id": "got_shae_false_testimony",
+    "work_id": "got",
+    "name": "Ложные показания Шаи на суде против Тириона",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_iron_bank_gold_loan",
+    "work_id": "got",
+    "name": "Многомиллионный золотой кредит Железного Банка Станнису",
+    "type": "artifact",
+    "avatar_url": "💰"
+  },
+  {
+    "id": "got_eyrie_snow_courtyard",
+    "work_id": "got",
+    "name": "Заснеженный двор Орлиного Гнезда (Снежный Винтерфелл)",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_high_hall_moon_door",
+    "work_id": "got",
+    "name": "Высокий чертог Орлиного Гнезда с Лунной Дверью",
+    "type": "location",
+    "avatar_url": "🕳️"
+  },
+  {
+    "id": "got_sansa_snow_winterfell",
+    "work_id": "got",
+    "name": "Снежный замок Винтерфелл Сансы Старк",
+    "type": "artifact",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_hot_pie_direwolf_bread",
+    "work_id": "got",
+    "name": "Хлебный волк от Пирожка для Арьи Старк",
+    "type": "artifact",
+    "avatar_url": "🍞"
+  },
+  {
+    "id": "got_moles_town_brothel",
+    "work_id": "got",
+    "name": "Бордель и погреб Кротового Городка",
+    "type": "location",
+    "avatar_url": "🏚️"
+  },
+  {
+    "id": "got_oberyn_poisoned_spear",
+    "work_id": "got",
+    "name": "Отравленное ядом мантикоры копье Оберина",
+    "type": "artifact",
+    "avatar_url": "🔱"
+  },
+  {
+    "id": "got_jorah_royal_pardon_scroll",
+    "work_id": "got",
+    "name": "Королевское помилование сира Джораха от Роберта",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_sansa_dark_feathered_dress",
+    "work_id": "got",
+    "name": "Черное оперенное платье Сансы («Темная Санса»)",
+    "type": "artifact",
+    "avatar_url": "👗"
+  },
+  {
+    "id": "got_mag_the_mighty",
+    "work_id": "got",
+    "name": "Маг Могучий (Mag the Mighty - Король Великанов)",
+    "type": "character",
+    "avatar_url": "🦣"
+  },
+  {
+    "id": "got_pypar",
+    "work_id": "got",
+    "name": "Пипар / Пип (Pyp - верный дозорный)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_castle_black_courtyard_battle",
+    "work_id": "got",
+    "name": "Двор Черного Замка (Арена битвы за Стену)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_the_inner_gate_tunnel",
+    "work_id": "got",
+    "name": "Ледяной туннель внутренней решетки Черного Замка",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_wall_massive_scythe",
+    "work_id": "got",
+    "name": "Стальная Коса Стены (Маятниковый клинок)",
+    "type": "artifact",
+    "avatar_url": "⚙️"
+  },
+  {
+    "id": "got_blacksmith_hammer_styr_kill",
+    "work_id": "got",
+    "name": "Кузнечный молот Джона Сноу (Смерть Стира)",
+    "type": "artifact",
+    "avatar_url": "🔨"
+  },
+  {
+    "id": "got_three_eyed_raven_human",
+    "work_id": "got",
+    "name": "Трёхглазый Ворон / Бринден Риверс (Старец в корнях)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_leaf_child_forest",
+    "work_id": "got",
+    "name": "Листочек (Leaf - Дитя Леса)",
+    "type": "character",
+    "avatar_url": "🌿"
+  },
+  {
+    "id": "got_three_eyed_raven_cave",
+    "work_id": "got",
+    "name": "Пещера Трёхглазого Ворона (Three-Eyed Raven's Cave)",
+    "type": "location",
+    "avatar_url": "🔮"
+  },
+  {
+    "id": "got_tower_of_hand_privy",
+    "work_id": "got",
+    "name": "Уборная Башни Десницы (Место гибели Тайвина)",
+    "type": "location",
+    "avatar_url": "🚽"
+  },
+  {
+    "id": "got_meereen_dragon_catacombs",
+    "work_id": "got",
+    "name": "Подземные катакомбы драконов под Великой Пирамидой",
+    "type": "location",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_saltpans_port",
+    "work_id": "got",
+    "name": "Порт Солеварни на побережье Трезубца",
+    "type": "location",
+    "avatar_url": "⚓"
+  },
+  {
+    "id": "got_hand_gold_chain_strangle",
+    "work_id": "got",
+    "name": "Золотая цепь Десницы (Удушение Шаи)",
+    "type": "artifact",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_zalla_charred_bones",
+    "work_id": "got",
+    "name": "Обугленные кости 3-летней девочки Заллы (Жертва Дрогона)",
+    "type": "artifact",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_maggy_the_frog",
+    "work_id": "got",
+    "name": "Мэгги Лягушка (Лесная ведьма-прорицательница)",
+    "type": "character",
+    "avatar_url": "🔮"
+  },
+  {
+    "id": "got_sons_of_the_harpy_group",
+    "work_id": "got",
+    "name": "Сыны Гарпии (Подпольное террористическое движение)",
+    "type": "character",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_illyrio_pentos_mansion",
+    "work_id": "got",
+    "name": "Вилла магистра Иллирио Мопатиса в Пентосе",
+    "type": "location",
+    "avatar_url": "🍇"
+  },
+  {
+    "id": "got_maggy_woods_tent",
+    "work_id": "got",
+    "name": "Шатер Мэгги Лягушки в лесах Западных Земель",
+    "type": "location",
+    "avatar_url": "⛺"
+  },
+  {
+    "id": "got_maggys_prophecy",
+    "work_id": "got",
+    "name": "Пророчество Мэгги Лягушки о трех саванах и королеве",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_mance_mercy_arrow",
+    "work_id": "got",
+    "name": "Стрела милосердия Джона Сноу в сердце Манса",
+    "type": "artifact",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_doran_martell",
+    "work_id": "got",
+    "name": "Принц Доран Мартелл (Владыка Дорна)",
+    "type": "character",
+    "avatar_url": "☀️"
+  },
+  {
+    "id": "got_house_of_black_and_white",
+    "work_id": "got",
+    "name": "Черно-Белый Дом и Зал Ликов (House of Black and White)",
+    "type": "location",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_water_gardens_dorne",
+    "work_id": "got",
+    "name": "Водные Сады Солнечного Копья в Дорне",
+    "type": "location",
+    "avatar_url": "🌴"
+  },
+  {
+    "id": "got_dornish_viper_threat_box",
+    "work_id": "got",
+    "name": "Шкатулка со змеей и кулоном Мирцеллы из Дорна",
+    "type": "artifact",
+    "avatar_url": "🐍"
+  },
+  {
+    "id": "got_lord_commander_voting_kettle",
+    "work_id": "got",
+    "name": "Котел для голосования за 998-го Лорда-Командующего",
+    "type": "artifact",
+    "avatar_url": "🗳️"
+  },
+  {
+    "id": "got_high_sparrow",
+    "work_id": "got",
+    "name": "Его Воробейшество (High Sparrow - Духовный вождь Воробьев)",
+    "type": "character",
+    "avatar_url": "🕊️"
+  },
+  {
+    "id": "got_waif_faceless",
+    "work_id": "got",
+    "name": "Бродяжка (The Waif - Служительница Многоликого)",
+    "type": "character",
+    "avatar_url": "🦯"
+  },
+  {
+    "id": "got_castle_black_chopping_block",
+    "work_id": "got",
+    "name": "Плаха Черного Замка (Казнь Яноса Слинта)",
+    "type": "location",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_needle_secret_rocks_hide",
+    "work_id": "got",
+    "name": "Тайник «Иглы» Арьи Старк в камнях Браавоса",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_qyburn_frankenstein_sheet",
+    "work_id": "got",
+    "name": "Оживающее чудовище Квиберна под простыней",
+    "type": "artifact",
+    "avatar_url": "🧟"
+  },
+  {
+    "id": "got_meereen_narrow_alley_ambush",
+    "work_id": "got",
+    "name": "Узкий переулок Миэрина (Место гибели сира Барристана)",
+    "type": "location",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_winterfell_lyanna_crypt",
+    "work_id": "got",
+    "name": "Крипта Винтерфелла перед статуей Лианны Старк",
+    "type": "location",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_faith_militant_carved_forehead",
+    "work_id": "got",
+    "name": "Вырезанная на лбу семиконечная звезда Воробьев",
+    "type": "artifact",
+    "avatar_url": "⭐"
+  },
+  {
+    "id": "got_winterfell_broken_tower",
+    "work_id": "got",
+    "name": "Разрушенная Башня Винтерфелла (Окно со свечой)",
+    "type": "location",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_jorah_greyscale_wrist",
+    "work_id": "got",
+    "name": "Зараженное серой хворью запястье сира Джораха",
+    "type": "artifact",
+    "avatar_url": "🪨"
+  },
+  {
+    "id": "got_broken_tower_candle_signal",
+    "work_id": "got",
+    "name": "Свеча в окне Разрушенной Башни (Сигнал Бриенне)",
+    "type": "artifact",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_hall_of_faces_braavos",
+    "work_id": "got",
+    "name": "Зал Ликов в Черно-белом доме (Hall of Faces)",
+    "type": "location",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_winterfell_godswood_wedding",
+    "work_id": "got",
+    "name": "Богороща Винтерфелла (Свадьба Сансы и Рамси)",
+    "type": "location",
+    "avatar_url": "🌳"
+  },
+  {
+    "id": "got_black_and_white_poison_well",
+    "work_id": "got",
+    "name": "Ядовитый колодец смерти в Черно-белом доме",
+    "type": "artifact",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_sansa_ripped_wedding_dress",
+    "work_id": "got",
+    "name": "Разорванное свадебное платье Сансы Старк",
+    "type": "artifact",
+    "avatar_url": "👗"
+  },
+  {
+    "id": "got_meereen_lower_fighting_pit",
+    "work_id": "got",
+    "name": "Малая бойцовая яма Миэрина (Арена встречи Тириона и Дени)",
+    "type": "location",
+    "avatar_url": "🏟️"
+  },
+  {
+    "id": "got_sept_of_baelor_dark_cells",
+    "work_id": "got",
+    "name": "Одиночные казематы Септы Бейлора (Темница Серсеи)",
+    "type": "location",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_long_farewell_poison_vial",
+    "work_id": "got",
+    "name": "Яд «Долгое прощание» и флакон противоядия Тиены",
+    "type": "artifact",
+    "avatar_url": "🧪"
+  },
+  {
+    "id": "got_old_maid_flayed_cross",
+    "work_id": "got",
+    "name": "Освежеванное тело старой служанки на кресте Винтерфелла",
+    "type": "artifact",
+    "avatar_url": "❌"
+  },
+  {
+    "id": "got_wun_wun",
+    "work_id": "got",
+    "name": "Вун Вун (Wun Wun - Великан из Сурового Дома)",
+    "type": "character",
+    "avatar_url": "🦣"
+  },
+  {
+    "id": "got_karsi_wildling",
+    "work_id": "got",
+    "name": "Карси (Karsi - Бесстрашная воительница одичалых)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_valyrian_blade_walker_shatter",
+    "work_id": "got",
+    "name": "Осколки Белого Ходока от меча «Длинный Коготь»",
+    "type": "artifact",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_great_pit_of_daznak",
+    "work_id": "got",
+    "name": "Великая Яма Дазнака в Миэрине (Арена полета Дрогона)",
+    "type": "location",
+    "avatar_url": "🏟️"
+  },
+  {
+    "id": "got_stannis_snowy_pyre_field",
+    "work_id": "got",
+    "name": "Заснеженное поле костра Ширен Баратеон",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_drogon_flight_saddleless",
+    "work_id": "got",
+    "name": "Первый полет Дейенерис на спине Дрогона («Valahd»)",
+    "type": "artifact",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_kings_landing_walk_of_shame",
+    "work_id": "got",
+    "name": "Улицы Королевской Гавани (Путь позора Серсеи)",
+    "type": "location",
+    "avatar_url": "🔔"
+  },
+  {
+    "id": "got_castle_black_traitor_post",
+    "work_id": "got",
+    "name": "Двор Черного Замка у таблички «Предатель»",
+    "type": "location",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_winterfell_snowdrift_leap",
+    "work_id": "got",
+    "name": "50-метровая стена Винтерфелла и сугроб побега",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_shame_brass_bell",
+    "work_id": "got",
+    "name": "Колокол позора септы Юнеллы («Shame!»)",
+    "type": "artifact",
+    "avatar_url": "🔔"
+  },
+  {
+    "id": "got_traitor_wooden_placard",
+    "work_id": "got",
+    "name": "Табличка «Предатель» (Traitor) убийц Джона Сноу",
+    "type": "artifact",
+    "avatar_url": "🪵"
+  },
+  {
+    "id": "got_dany_dropped_ring",
+    "work_id": "got",
+    "name": "Кольцо Дейенерис, брошенное в траву Дотракийского моря",
+    "type": "artifact",
+    "avatar_url": "💍"
+  },
+  {
+    "id": "got_khal_moro",
+    "work_id": "got",
+    "name": "Кхал Моро (Вождь великого дотракийского кхаласара)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_castle_black_corpse_room",
+    "work_id": "got",
+    "name": "Комната Джона Сноу в Черном Замке (Оборона с Призраком)",
+    "type": "location",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_wolfswood_snow_stream",
+    "work_id": "got",
+    "name": "Заснеженный ручей Волчьего Леса (Спасение Бриенной)",
+    "type": "location",
+    "avatar_url": "🌲"
+  },
+  {
+    "id": "got_blind_arya_wooden_quarterstaff",
+    "work_id": "got",
+    "name": "Учебный боевой шест слепой Арьи Старк",
+    "type": "artifact",
+    "avatar_url": "🦯"
+  },
+  {
+    "id": "got_euron_greyjoy",
+    "work_id": "got",
+    "name": "Эурон Грейджой / Вороний Глаз (Euron Greyjoy - Король Шторма)",
+    "type": "character",
+    "avatar_url": "🐙"
+  },
+  {
+    "id": "got_pyke_swinging_rope_bridge",
+    "work_id": "got",
+    "name": "Качающийся канатный мост Пайка над бездной",
+    "type": "location",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_winterfell_kennels_walda",
+    "work_id": "got",
+    "name": "Псарня Винтерфелла (Казнь Уолды Фрей и младенца)",
+    "type": "location",
+    "avatar_url": "🐕"
+  },
+  {
+    "id": "got_valyrian_resurrection_hair",
+    "work_id": "got",
+    "name": "Срезанные пряди волос Джона Сноу в жаровне",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_dragon_heavy_iron_chains",
+    "work_id": "got",
+    "name": "Тяжелые кованые цепи драконов в катакомбах Миэрина",
+    "type": "artifact",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_arthur_dayne",
+    "work_id": "got",
+    "name": "Сир Артур Дейн / Меч Зари (The Sword of the Morning)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_tower_of_joy_dorne",
+    "work_id": "got",
+    "name": "Башня Радости в Дорне (Tower of Joy)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_vaes_dothrak_temple_dosh",
+    "work_id": "got",
+    "name": "Храм Дош Кхалин в Ваес Дотрак",
+    "type": "location",
+    "avatar_url": "🛖"
+  },
+  {
+    "id": "got_dawn_valyrian_greatsword",
+    "work_id": "got",
+    "name": "Двуручный меч «Рассвет» сира Артура Дейна (Dawn)",
+    "type": "weapon",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_shaggydog_severed_head",
+    "work_id": "got",
+    "name": "Отрубленная голова лютоволка Лохматика",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_lord_commander_black_cloak",
+    "work_id": "got",
+    "name": "Черный плащ Лорда-Командующего Джона Сноу",
+    "type": "artifact",
+    "avatar_url": "🧥"
+  },
+  {
+    "id": "got_knights_of_the_vale",
+    "work_id": "got",
+    "name": "Рыцари Долины Аррен (Тяжелая конница Долины)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_vaes_dothrak_burning_temple",
+    "work_id": "got",
+    "name": "Пылающий храм Дош Кхалин в Ваес Дотрак",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_runestone_vale_castle",
+    "work_id": "got",
+    "name": "Замок Рунный Камень (Резиденция дома Ройсов)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_pink_letter_bastard",
+    "work_id": "got",
+    "name": "Розовое Письмо Рамси Болтона («Come and see»)",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_dosh_khaleen_braziers",
+    "work_id": "got",
+    "name": "Огненные жаровни храма Дош Кхалин",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_cave_back_wooden_door",
+    "work_id": "got",
+    "name": "Задняя дубовая дверь пещеры Ворона («Hold the Door»)",
+    "type": "location",
+    "avatar_url": "🚪"
+  },
+  {
+    "id": "got_old_wyk_kingsmoot_hill",
+    "work_id": "got",
+    "name": "Холм Вече на Старом Вике (Kingsmoot)",
+    "type": "location",
+    "avatar_url": "🪨"
+  },
+  {
+    "id": "got_night_king_ice_mark_arm",
+    "work_id": "got",
+    "name": "Ледяная метка касания Короля Ночи на руке Брана",
+    "type": "artifact",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_first_white_walker_dragonglass",
+    "work_id": "got",
+    "name": "Обсидиановый кинжал создания первого Белого Ходока",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_sansa_sewn_stark_cloak",
+    "work_id": "got",
+    "name": "Новый меховой плащ дома Старков, сшитый Сансой для Джона",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_benjen_coldhands",
+    "work_id": "got",
+    "name": "Бенджен Старк / Холодные Руки (Benjen Stark - Дядя Брана)",
+    "type": "character",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_randyll_tarly",
+    "work_id": "got",
+    "name": "Лорд Рэндилл Тарли (Грозный лорд Рогова Холма)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_horn_hill_castle",
+    "work_id": "got",
+    "name": "Замок Рогов Холм (Родовое гнездо дома Тарли)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_great_sept_front_steps_alliance",
+    "work_id": "got",
+    "name": "Ступени Великой Септы (Союз Короны и Веры)",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_heartsbane_valyrian_sword",
+    "work_id": "got",
+    "name": "Валирийский двуручный меч «Губитель Сердец» (Heartsbane)",
+    "type": "weapon",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_benjen_fire_chain_flail",
+    "work_id": "got",
+    "name": "Огненный цеп и коса Бенджена Старка",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_brother_ray",
+    "work_id": "got",
+    "name": "Брат Рэй (Brother Ray - Септон-миротворец в Речных Землях)",
+    "type": "character",
+    "avatar_url": "🪵"
+  },
+  {
+    "id": "got_lyanna_mormont",
+    "work_id": "got",
+    "name": "Лианна Мормонт (Леди Медвежьего Острова - 10 лет)",
+    "type": "character",
+    "avatar_url": "🐻"
+  },
+  {
+    "id": "got_brother_ray_sept_commune",
+    "work_id": "got",
+    "name": "Деревянная община брата Рэя в Речных Землях",
+    "type": "location",
+    "avatar_url": "⛺"
+  },
+  {
+    "id": "got_bear_island_hall",
+    "work_id": "got",
+    "name": "Чертог Медвежьего Острова дома Мормонтов",
+    "type": "location",
+    "avatar_url": "🐻"
+  },
+  {
+    "id": "got_braavos_canal_bridge_stabbing",
+    "work_id": "got",
+    "name": "Мост Браавоса над каналом (Нападение Бродяжки)",
+    "type": "location",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_margaery_drawn_rose_note",
+    "work_id": "got",
+    "name": "Тайная записка Маргери с нарисованной розой Тиреллов",
+    "type": "artifact",
+    "avatar_url": "🌹"
+  },
+  {
+    "id": "got_hound_woodcutting_axe",
+    "work_id": "got",
+    "name": "Дровосечный топор Сандора Клигана (Орудие мести)",
+    "type": "artifact",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_mormont_62_warriors",
+    "work_id": "got",
+    "name": "62 закаленных воина Медвежьего Острова",
+    "type": "artifact",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_braavos_dark_room_needle",
+    "work_id": "got",
+    "name": "Темная комната Арьи Старк со свечой и «Иглой»",
+    "type": "location",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_red_keep_iron_throne_ban",
+    "work_id": "got",
+    "name": "Тронный зал Красного Замка (Запрет суда поединком)",
+    "type": "location",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_waif_severed_face_hall",
+    "work_id": "got",
+    "name": "Срезанное лицо Бродяжки в Зале Ликов",
+    "type": "artifact",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_sliced_candle_darkness",
+    "work_id": "got",
+    "name": "Перерубленная свеча Арьи Старк («Бой в темноте»)",
+    "type": "artifact",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_battle_of_bastards_field",
+    "work_id": "got",
+    "name": "Поле Битвы Бастардов у Винтерфелла (Гора тел)",
+    "type": "location",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_winterfell_kennels_ramsay_death",
+    "work_id": "got",
+    "name": "Псарня Винтерфелла (Казнь Рамси его псами)",
+    "type": "location",
+    "avatar_url": "🐕"
+  },
+  {
+    "id": "got_slavers_bay_burning_armada",
+    "work_id": "got",
+    "name": "Залив Работорговцев (Пепелище армады и Дракарис)",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_mormont_wooden_shield_arrows",
+    "work_id": "got",
+    "name": "Деревянный щит дома Мормонтов со стрелами Рамси",
+    "type": "artifact",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_wun_wun_arrow_eye",
+    "work_id": "got",
+    "name": "Последняя стрела Рамси в глаз великана Вун Вуна",
+    "type": "artifact",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_stark_direwolf_banner_winterfell",
+    "work_id": "got",
+    "name": "Знамя лютоволка Старков над стенами Винтерфелла",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_great_sept_wildfire_crater",
+    "work_id": "got",
+    "name": "Кратер взорванной Великой Септы Бейлора",
+    "type": "location",
+    "avatar_url": "💥"
+  },
+  {
+    "id": "got_twins_dining_hall_frey_pie",
+    "work_id": "got",
+    "name": "Трапезная Близнецов (Пирог из Фреев и месть Арьи)",
+    "type": "location",
+    "avatar_url": "🥧"
+  },
+  {
+    "id": "got_winterfell_great_hall_king_north",
+    "work_id": "got",
+    "name": "Великий Чертог Винтерфелла (Коронация Короля Севера)",
+    "type": "location",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_targaryen_invasion_armada",
+    "work_id": "got",
+    "name": "Великий Флот вторжения Таргариенов в Узком Море",
+    "type": "location",
+    "avatar_url": "⛵"
+  },
+  {
+    "id": "got_hand_of_the_queen_pin",
+    "work_id": "got",
+    "name": "Серебряная брошь Десницы Королевы (Тирион Ланнистер)",
+    "type": "artifact",
+    "avatar_url": "🪙"
+  },
+  {
+    "id": "got_frey_pie_finger",
+    "work_id": "got",
+    "name": "Пирог с мясом сыновей Уолдера Фрея (Frey Pie)",
+    "type": "artifact",
+    "avatar_url": "🥧"
+  },
+  {
+    "id": "got_cersei_silver_crown",
+    "work_id": "got",
+    "name": "Серебряная корона королевы Серсеи Ланнистер",
+    "type": "artifact",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_dragonstone_painted_table_room",
+    "work_id": "got",
+    "name": "Палата Расписного Стола на Драконьем Камне",
+    "type": "location",
+    "avatar_url": "🗺️"
+  },
+  {
+    "id": "got_kings_landing_map_courtyard",
+    "work_id": "got",
+    "name": "Двор с расписной картой Вестероса в Красном Замке",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_citadel_restricted_library",
+    "work_id": "got",
+    "name": "Запретная библиотека Великой Цитадели Староместа",
+    "type": "location",
+    "avatar_url": "📖"
+  },
+  {
+    "id": "got_poisoned_arbor_gold_freys",
+    "work_id": "got",
+    "name": "Отравленное вино «Арборское золотое» для дома Фреев",
+    "type": "artifact",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_citadel_dragonglass_map_book",
+    "work_id": "got",
+    "name": "Древний фолиант Цитадели о залежах обсидиана на Драконьем Камне",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_narrow_sea_naval_battle_euron",
+    "work_id": "got",
+    "name": "Акватория Узкого Моря (Ночная морская битва Эурона)",
+    "type": "location",
+    "avatar_url": "⚓"
+  },
+  {
+    "id": "got_red_keep_dragon_skull_crypt",
+    "work_id": "got",
+    "name": "Крипта драконьих черепов Красного Замка (Скорпион)",
+    "type": "location",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_crossroads_inn_hot_pie",
+    "work_id": "got",
+    "name": "Гостиница на перекрестке (Встреча Арьи с Пирожком)",
+    "type": "location",
+    "avatar_url": "🍞"
+  },
+  {
+    "id": "got_greyscale_surgical_scalpel",
+    "work_id": "got",
+    "name": "Хирургический скальпель и мазь Сэма от серой хвори",
+    "type": "artifact",
+    "avatar_url": "🩹"
+  },
+  {
+    "id": "got_dragonstone_throne_room_meeting",
+    "work_id": "got",
+    "name": "Тронный зал Драконьего Камня (Встреча Льда и Пламени)",
+    "type": "location",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_highgarden_olenna_solar",
+    "work_id": "got",
+    "name": "Покои леди Оленны в замке Хайгарден (Падение роз)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_kings_landing_ellaria_dungeon",
+    "work_id": "got",
+    "name": "Темница Элларии Сэнд в подземельях Красного Замка",
+    "type": "location",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_olenna_poisoned_wine_goblet",
+    "work_id": "got",
+    "name": "Кубок отравленного вина леди Оленны («Tell Cersei»)",
+    "type": "artifact",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_long_farewell_cersei_kiss",
+    "work_id": "got",
+    "name": "Поцелуй Серсеи ядом «Долгое прощание» для Тиены",
+    "type": "artifact",
+    "avatar_url": "💋"
+  },
+  {
+    "id": "got_blackwater_loot_train_field",
+    "work_id": "got",
+    "name": "Поле огненной битвы у Черноводной (Разгром конвоя)",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_dragonstone_obsidian_cave_paintings",
+    "work_id": "got",
+    "name": "Пещера Драконьего Камня с наскальными рисунками",
+    "type": "location",
+    "avatar_url": "🪨"
+  },
+  {
+    "id": "got_winterfell_sparring_courtyard",
+    "work_id": "got",
+    "name": "Тренировочный двор Винтерфелла (Дуэль Арьи и Бриенны)",
+    "type": "location",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_eastwatch_ice_cells_gate",
+    "work_id": "got",
+    "name": "Ледяные казематы и ворота Восточного Дозора у Моря",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_dragonstone_cliff_drogon_landing",
+    "work_id": "got",
+    "name": "Скала Драконьего Камня (Прикосновение Джона к Дрогону)",
+    "type": "location",
+    "avatar_url": "🐉"
+  },
+  {
+    "id": "got_flea_bottom_blacksmith_gendry",
+    "work_id": "got",
+    "name": "Кузница Блошиного Конца (Возвращение Джендри)",
+    "type": "location",
+    "avatar_url": "🔨"
+  },
+  {
+    "id": "got_gendry_baratheon_warhammer",
+    "work_id": "got",
+    "name": "Боевой кованый молот Джендри Баратеона",
+    "type": "weapon",
+    "avatar_url": "🔨"
+  },
+  {
+    "id": "got_beyond_wall_frozen_lake_rock",
+    "work_id": "got",
+    "name": "Остров на замерзшем озере за Стеной (Окружение вихтами)",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_eastwatch_ship_cabin_hands",
+    "work_id": "got",
+    "name": "Каюта корабля у Восточного Дозора (Присяга Джона Сноу)",
+    "type": "location",
+    "avatar_url": "🚢"
+  },
+  {
+    "id": "got_night_king_ice_javelin",
+    "work_id": "got",
+    "name": "Ледяное метательное копье Короля Ночи",
+    "type": "artifact",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_captured_wight_iron_cage",
+    "work_id": "got",
+    "name": "Захваченный живой мертвец (Вихт в цепях)",
+    "type": "artifact",
+    "avatar_url": "🧟"
+  },
+  {
+    "id": "got_dragonpit_ruins_summit",
+    "work_id": "got",
+    "name": "Руины Драконьего Логова в Королевской Гавани (Великий Саммит)",
+    "type": "location",
+    "avatar_url": "🏟️"
+  },
+  {
+    "id": "got_winterfell_great_hall_baelish_trial",
+    "work_id": "got",
+    "name": "Великий Чертог Винтерфелла (Суд и казнь Мизинца)",
+    "type": "location",
+    "avatar_url": "⚖️"
+  },
+  {
+    "id": "got_eastwatch_collapsed_wall_breach",
+    "work_id": "got",
+    "name": "Разрушенный участок Стены у Восточного Дозора",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_targaryen_ship_love_cabin",
+    "work_id": "got",
+    "name": "Каюта корабля Дейенерис (Любовь Джона и Дени)",
+    "type": "location",
+    "avatar_url": "🚢"
+  },
+  {
+    "id": "got_baelish_slit_throat_dagger",
+    "work_id": "got",
+    "name": "Перерезанное горло Петира Бейлиша валирийским кинжалом",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_aegon_targaryen_true_name",
+    "work_id": "got",
+    "name": "Истинное имя Джона Сноу: Эйгон Таргариен (Aegon Targaryen)",
+    "type": "artifact",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_last_hearth_severed_spiral",
+    "work_id": "got",
+    "name": "Чертог Последнего Очага (Спираль отрубленных конечностей)",
+    "type": "location",
+    "avatar_url": "🌀"
+  },
+  {
+    "id": "got_northern_waterfall_canyon",
+    "work_id": "got",
+    "name": "Заснеженный водопад Севера (Полет на драконе Рейгале)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_winterfell_crypt_ned_tomb_truth",
+    "work_id": "got",
+    "name": "Гробница Неда Старка в крипте (Открытие тайны Сэмом)",
+    "type": "location",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_umber_flaming_limb_spiral",
+    "work_id": "got",
+    "name": "Пылающая спираль из останков Неда Амбера на стене",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_cersei_golden_company_fleet",
+    "work_id": "got",
+    "name": "Флот Золотых Мечей (20 000 наемников капитана Стрикленда)",
+    "type": "artifact",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_winterfell_great_hearth_knighting",
+    "work_id": "got",
+    "name": "Очаг Великого Чертога Винтерфелла (Посвящение Бриенны)",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_winterfell_forge_dragonglass_staff",
+    "work_id": "got",
+    "name": "Кузница Винтерфелла (Оружие Арьи из драконьего стекла)",
+    "type": "location",
+    "avatar_url": "🔨"
+  },
+  {
+    "id": "got_arya_dragonglass_twin_spear",
+    "work_id": "got",
+    "name": "Двойное трансформирующееся обсидиановое копье Арьи",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_jenny_of_oldstones_ballad",
+    "work_id": "got",
+    "name": "Песнь «Дженни из Старых Камней» в исполнении Подрика",
+    "type": "artifact",
+    "avatar_url": "🎶"
+  },
+  {
+    "id": "got_brienne_ser_title",
+    "work_id": "got",
+    "name": "Рыцарский сан сира Бриенны Тарт (Рыцарь Семи Королевств)",
+    "type": "artifact",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_battle_of_winterfell_godswood",
+    "work_id": "got",
+    "name": "Богороща Винтерфелла (Падение Короля Ночи от кинжала Арьи)",
+    "type": "location",
+    "avatar_url": "🌳"
+  },
+  {
+    "id": "got_winterfell_flaming_trench",
+    "work_id": "got",
+    "name": "Огненный ров вокруг замка Винтерфелл",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_valyrian_dagger_night_king_kill",
+    "work_id": "got",
+    "name": "Валирийский кинжал победы над Королем Ночи («Drop Catch»)",
+    "type": "artifact",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_melisandre_dissolving_dust",
+    "work_id": "got",
+    "name": "Прах растворившейся на рассвете жрицы Мелисандры",
+    "type": "artifact",
+    "avatar_url": "✨"
+  },
+  {
+    "id": "got_kings_landing_front_gate_execution",
+    "work_id": "got",
+    "name": "Стены и ворота Королевской Гавани (Казнь Миссандеи)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_dragonstone_strait_ambush_rhaegal",
+    "work_id": "got",
+    "name": "Пролив у Драконьего Камня (Гибель дракона Рейгаля)",
+    "type": "location",
+    "avatar_url": "⚓"
+  },
+  {
+    "id": "got_winterfell_funeral_pyres",
+    "work_id": "got",
+    "name": "Погребальные костры Винтерфелла после Долгой Ночи",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_missandei_last_word_dracarys",
+    "work_id": "got",
+    "name": "Предсмертный крик Миссандеи: «Dracarys!»",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_euron_scorpion_fleet_battery",
+    "work_id": "got",
+    "name": "Корабельные батареи баллист «Скорпион» флота Эурона",
+    "type": "artifact",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_kings_landing_burning_streets_holocaust",
+    "work_id": "got",
+    "name": "Пылающие улицы Королевской Гавани (Пепелище)",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_red_keep_staircase_cleganebowl",
+    "work_id": "got",
+    "name": "Разрушенная башня Красного Замка (Клеганбоул)",
+    "type": "location",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_red_keep_crypt_collapsed_rubble",
+    "work_id": "got",
+    "name": "Заваленная каменная крипта Красного Замка (Гибель близнецов)",
+    "type": "location",
+    "avatar_url": "🪨"
+  },
+  {
+    "id": "got_bells_of_kings_landing_surrender",
+    "work_id": "got",
+    "name": "Колокола Королевской Гавани (Звон капитуляции)",
+    "type": "artifact",
+    "avatar_url": "🔔"
+  },
+  {
+    "id": "got_arya_pale_white_horse",
+    "work_id": "got",
+    "name": "Белый конь среди пепла Королевской Гавани",
+    "type": "artifact",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_ruined_iron_throne_room_ash",
+    "work_id": "got",
+    "name": "Разрушенный тронный зал под пеплом (Гибель Дейенерис)",
+    "type": "location",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_dragonpit_great_council_election",
+    "work_id": "got",
+    "name": "Драконье Логово (Великий Совет и избрание короля Брана)",
+    "type": "location",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_sunset_sea_ship_arya",
+    "work_id": "got",
+    "name": "Корабль Арьи под флагом Старков в Закатном Море",
+    "type": "location",
+    "avatar_url": "⛵"
+  },
+  {
+    "id": "got_true_north_beyond_wall_spring",
+    "work_id": "got",
+    "name": "Земли за Стеной (Марш Свободного Народа к весне)",
+    "type": "location",
+    "avatar_url": "🌿"
+  },
+  {
+    "id": "got_melted_iron_throne_slag",
+    "work_id": "got",
+    "name": "Расплавленный Железный Трон (Огненное дыхание Дрогона)",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_white_book_jaime_lannister_entry",
+    "work_id": "got",
+    "name": "Белая Книга Королевской Гвардии с записью Бриенны о Джейме",
+    "type": "artifact",
+    "avatar_url": "📖"
+  },
+  {
+    "id": "got_song_of_ice_and_fire_archmaester_book",
+    "work_id": "got",
+    "name": "Книга «Песнь Льда и Пламени» архимейстера Эброза",
+    "type": "artifact",
+    "avatar_url": "📚"
+  },
+  {
+    "id": "got_hardhome",
+    "work_id": "got",
+    "name": "Суровый Дом (Hardhome)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_volantis",
+    "work_id": "got",
+    "name": "Волантис (Volantis)",
+    "type": "location",
+    "avatar_url": "🌉"
+  },
+  {
+    "id": "got_valyria",
+    "work_id": "got",
+    "name": "Руины Валирии (Valyria)",
+    "type": "location",
+    "avatar_url": "🌋"
+  },
+  {
+    "id": "got_haunted_forest",
+    "work_id": "got",
+    "name": "Зачарованный Лес (The Haunted Forest)",
+    "type": "location",
+    "avatar_url": "🌲"
+  },
+  {
+    "id": "got_meereen",
+    "work_id": "got",
+    "name": "Миэрин (Meereen)",
+    "type": "location",
+    "avatar_url": "🏯"
+  },
+  {
+    "id": "got_yunkai",
+    "work_id": "got",
+    "name": "Юнкай (Yunkai)",
+    "type": "location",
+    "avatar_url": "🏜️"
+  },
+  {
+    "id": "got_qarth",
+    "work_id": "got",
+    "name": "Кварт (Qarth)",
+    "type": "location",
+    "avatar_url": "🐪"
+  },
+  {
+    "id": "got_riverrun",
+    "work_id": "got",
+    "name": "Риверран (Riverrun)",
+    "type": "location",
+    "avatar_url": "🐟"
+  },
+  {
+    "id": "got_pyke",
+    "work_id": "got",
+    "name": "Пайк / Железные Острова (Pyke)",
+    "type": "location",
+    "avatar_url": "🦑"
+  },
+  {
+    "id": "got_dreadfort",
+    "work_id": "got",
+    "name": "Дредфорт (The Dreadfort)",
+    "type": "location",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_braavos",
+    "work_id": "got",
+    "name": "Браавос (Braavos)",
+    "type": "location",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_storms_end",
+    "work_id": "got",
+    "name": "Штормовой Предел (Storm's End)",
+    "type": "location",
+    "avatar_url": "⛈️"
+  },
+  {
+    "id": "got_septa_mordane",
+    "work_id": "got",
+    "name": "Септа Мордейн (Septa Mordane - Наставница)",
+    "type": "character",
+    "avatar_url": "🧵"
+  },
+  {
+    "id": "got_tommen_baratheon",
+    "work_id": "got",
+    "name": "Томмен Баратеон (King Tommen I Baratheon)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_myrcella_baratheon",
+    "work_id": "got",
+    "name": "Принцесса Мирцелла Баратеон (Princess Myrcella)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_jon_arryn",
+    "work_id": "got",
+    "name": "Лорд Джон Аррен (Jon Arryn - Покойный Десница Короля)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_wolf_grey_wind",
+    "work_id": "got",
+    "name": "Лютоволк Серый Ветер (Grey Wind - Волчонок Робба)",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_wolf_shaggydog",
+    "work_id": "got",
+    "name": "Лютоволк Лохматый Песик (Shaggydog - Волчонок Рикона)",
+    "type": "artifact",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_dany_silver_mare",
+    "work_id": "got",
+    "name": "Серебряная кобылица Дейенерис (Свадебный дар Дрого)",
+    "type": "artifact",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_feather_lyanna_statue",
+    "work_id": "got",
+    "name": "Перо в ладони статуи Лианны Старк в крипте",
+    "type": "artifact",
+    "avatar_url": "🪶"
+  },
+  {
+    "id": "got_pentos_illyrio_manse",
+    "work_id": "got",
+    "name": "Поместье магистра Иллирио в Пентосе",
+    "type": "location",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_dothraki_wedding_beach",
+    "work_id": "got",
+    "name": "Морской берег у Пентоса (Свадьба кхала Дрого)",
+    "type": "location",
+    "avatar_url": "🌊"
+  },
+  {
+    "id": "got_kings_landing_silent_sisters_crypt",
+    "work_id": "got",
+    "name": "Усыпальница Молчаливых Сестер в Королевской Гавани (Тело Джона Аррена)",
+    "type": "location",
+    "avatar_url": "🕯️"
+  },
+  {
+    "id": "got_irri",
+    "work_id": "got",
+    "name": "Ирри (Irri - Служанка кхалиси)",
+    "type": "character",
+    "avatar_url": "🧕"
+  },
+  {
+    "id": "got_renly_baratheon",
+    "work_id": "got",
+    "name": "Ренли Баратеон (Lord Renly Baratheon)",
+    "type": "character",
+    "avatar_url": "🦌"
+  },
+  {
+    "id": "got_barristan_selmy",
+    "work_id": "got",
+    "name": "Сир Барристан Селми (Ser Barristan Selmy - Отважный)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_ruby_ford_trident",
+    "work_id": "got",
+    "name": "Рубиновый Брод на Трезубце (Схватка Арьи и Джоффри)",
+    "type": "location",
+    "avatar_url": "🌊"
+  },
+  {
+    "id": "got_lannister_blonde_hair",
+    "work_id": "got",
+    "name": "Прядь золотых волос Серсеи в заброшенной башне",
+    "type": "artifact",
+    "avatar_url": "👱‍♀️"
+  },
+  {
+    "id": "got_wooden_practice_sticks",
+    "work_id": "got",
+    "name": "Деревянные палки для фехтования Арьи и Мики",
+    "type": "artifact",
+    "avatar_url": "🪵"
+  },
+  {
+    "id": "got_lancel",
+    "work_id": "got",
+    "name": "Лансель Ланнистер (Lancel Lannister - Оруженосец короля)",
+    "type": "character",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_rast",
+    "work_id": "got",
+    "name": "Раст (Rast - Новобранец Ночного Дозора)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_red_keep",
+    "work_id": "got",
+    "name": "Красный Замок (The Red Keep - Цитадель Короны)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_castle_black_courtyard",
+    "work_id": "got",
+    "name": "Тренировочный двор Черного Замка (Муштра Торна)",
+    "type": "location",
+    "avatar_url": "❄️"
+  },
+  {
+    "id": "got_tourney_hand_decree",
+    "work_id": "got",
+    "name": "Королевский указ о Турнире Десницы (Приз 40 000 драконов)",
+    "type": "artifact",
+    "avatar_url": "🏆"
+  },
+  {
+    "id": "got_hugh_of_the_vale",
+    "work_id": "got",
+    "name": "Сир Хью из Долины (Ser Hugh of the Vale)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_tobho_mott",
+    "work_id": "got",
+    "name": "Тобхо Мотт (Tobho Mott - Мастер-оружейник со Стальной улицы)",
+    "type": "character",
+    "avatar_url": "🔨"
+  },
+  {
+    "id": "got_mountain_splintered_lance",
+    "work_id": "got",
+    "name": "Расщепленное копье Горы, пронзившее горло сира Хью",
+    "type": "artifact",
+    "avatar_url": "🪵"
+  },
+  {
+    "id": "got_mord_gaoler",
+    "work_id": "got",
+    "name": "Морд (Mord - Тюремщик Небесных Камер)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_moon_brothers_tribesmen",
+    "work_id": "got",
+    "name": "Горные племена Лунных Гор (Лунные Братья)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_mhaegen_and_barra",
+    "work_id": "got",
+    "name": "Мэйген и младенец Барра (Бастард короля Роберта)",
+    "type": "character",
+    "avatar_url": "👶"
+  },
+  {
+    "id": "got_high_pass_moon_mountains",
+    "work_id": "got",
+    "name": "Высокий перевал в Лунных Горах (Засада клановцев)",
+    "type": "location",
+    "avatar_url": "🏔️"
+  },
+  {
+    "id": "got_hand_badge_resignation",
+    "work_id": "got",
+    "name": "Сброшенный знак Десницы Неда Старка на столе Совета",
+    "type": "artifact",
+    "avatar_url": "✋"
+  },
+  {
+    "id": "got_ros",
+    "work_id": "got",
+    "name": "Роз (Ros - Куртизанка из Зимнего Городка)",
+    "type": "character",
+    "avatar_url": "💃"
+  },
+  {
+    "id": "got_dosh_khaleen_crones",
+    "work_id": "got",
+    "name": "Жрицы Дош Кхалин (Dosh Khaleen - Вдовы кхалов)",
+    "type": "character",
+    "avatar_url": "👵"
+  },
+  {
+    "id": "got_stiv_wildling",
+    "work_id": "got",
+    "name": "Стив (Stiv - Одичалый-разбойник)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_dany_brazier_dragon_egg",
+    "work_id": "got",
+    "name": "Раскаленная жаровня с драконьим яйцом Дейенерис",
+    "type": "artifact",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_fortified_strongwine_flask",
+    "work_id": "got",
+    "name": "Мех с крепленым вином Ланселя для короля Роберта",
+    "type": "artifact",
+    "avatar_url": "🍷"
+  },
+  {
+    "id": "got_tywin_skinned_stag",
+    "work_id": "got",
+    "name": "Свежеванная туша оленя в шатре Тайвина Ланнистера",
+    "type": "artifact",
+    "avatar_url": "🦌"
+  },
+  {
+    "id": "got_meryn_trant",
+    "work_id": "got",
+    "name": "Сир Мерин Трант (Ser Meryn Trant - Королевский Гвардеец)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_kevan_lannister",
+    "work_id": "got",
+    "name": "Сир Киван Ланнистер (Ser Kevan Lannister)",
+    "type": "character",
+    "avatar_url": "🦁"
+  },
+  {
+    "id": "got_mago_dothraki",
+    "work_id": "got",
+    "name": "Маго (Mago - Всадник Дрого)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_othor_wight",
+    "work_id": "got",
+    "name": "Отор (Othor - Восставший мертвец-вихт)",
+    "type": "character",
+    "avatar_url": "🧟"
+  },
+  {
+    "id": "got_barristan_armor_discard",
+    "work_id": "got",
+    "name": "Сброшенные белые доспехи сира Барристана Селми",
+    "type": "artifact",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_greatjon_severed_fingers",
+    "work_id": "got",
+    "name": "Два откушенных пальца Большого Джона Амбера",
+    "type": "artifact",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_qotho_bloodrider",
+    "work_id": "got",
+    "name": "Квото (Qotho - Кровный всадник Дрого)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_green_fork_battlefield",
+    "work_id": "got",
+    "name": "Поле битвы на Зеленом Зубце (Green Fork)",
+    "type": "location",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_tysha_silver_coin_memory",
+    "work_id": "got",
+    "name": "Воспоминание о серебряных монетах Тиши",
+    "type": "artifact",
+    "avatar_url": "🪙"
+  },
+  {
+    "id": "got_drogo_sacrificed_stallion",
+    "work_id": "got",
+    "name": "Кровь принесенного в жертву жеребца кхала Дрого",
+    "type": "artifact",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_hot_pie",
+    "work_id": "got",
+    "name": "Пирожок (Hot Pie - Мальчик-пекарь)",
+    "type": "character",
+    "avatar_url": "🥖"
+  },
+  {
+    "id": "got_lommy_greenhands",
+    "work_id": "got",
+    "name": "Ломми Зеленые Руки (Lommy Greenhands)",
+    "type": "character",
+    "avatar_url": "👦"
+  },
+  {
+    "id": "got_roose_bolton",
+    "work_id": "got",
+    "name": "Лорд Русе Болтон (Владыка Дредфорта)",
+    "type": "character",
+    "avatar_url": "🩸"
+  },
+  {
+    "id": "got_black_raven_death_letter",
+    "work_id": "got",
+    "name": "Воронье письмо с черной печатью о смерти Неда Старка",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_alton_lannister",
+    "work_id": "got",
+    "name": "Элтон Ланнистер (Alton Lannister - Пленный кузен)",
+    "type": "character",
+    "avatar_url": "🦁"
+  },
+  {
+    "id": "got_kovarro",
+    "work_id": "got",
+    "name": "Коварро (Kovarro - Кровный всадник кхалиси)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_aggo",
+    "work_id": "got",
+    "name": "Агго (Aggo - Кровный всадник кхалиси)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_dragonstone_burning_beach",
+    "work_id": "got",
+    "name": "Пляж Драконьего Камня (Сожжение статуй Семерых)",
+    "type": "location",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_salladhor_saan",
+    "work_id": "got",
+    "name": "Салладор Саан (Salladhor Saan - Пиратский адмирал Лиса)",
+    "type": "character",
+    "avatar_url": "🏴‍☠️"
+  },
+  {
+    "id": "got_matthos_seaworth",
+    "work_id": "got",
+    "name": "Маттос Сиворт (Matthos Seaworth - Сын Давоса)",
+    "type": "character",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_rorge",
+    "work_id": "got",
+    "name": "Рорж (Rorge - Преступник из клетки)",
+    "type": "character",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_biter",
+    "work_id": "got",
+    "name": "Кусака (Biter - Людоед из клетки)",
+    "type": "character",
+    "avatar_url": "🦷"
+  },
+  {
+    "id": "got_lordsport",
+    "work_id": "got",
+    "name": "Лордспорт на Пайке (Гавань Железных Островов)",
+    "type": "location",
+    "avatar_url": "⚓"
+  },
+  {
+    "id": "got_tower_of_the_hand",
+    "work_id": "got",
+    "name": "Башня Десницы в Красном Замке",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_painted_table",
+    "work_id": "got",
+    "name": "Расписной Стол Драконьего Камня",
+    "type": "location",
+    "avatar_url": "🗺️"
+  },
+  {
+    "id": "got_amory_lorch",
+    "work_id": "got",
+    "name": "Сир Амори Лорх (Ser Amory Lorch - Капитан Ланнистеров)",
+    "type": "character",
+    "avatar_url": "🦁"
+  },
+  {
+    "id": "got_pycelle_severed_beard",
+    "work_id": "got",
+    "name": "Срезанная кинжалом Бронна седая борода Пицеля",
+    "type": "artifact",
+    "avatar_url": "🧔"
+  },
+  {
+    "id": "got_tickler_torturer",
+    "work_id": "got",
+    "name": "Щекотун (The Tickler - Палач Харренхолла)",
+    "type": "character",
+    "avatar_url": "🐀"
+  },
+  {
+    "id": "got_shadow_assassin_entity",
+    "work_id": "got",
+    "name": "Теневой Демон-Убийца (Shadow Creature Мелисандры)",
+    "type": "character",
+    "avatar_url": "👤"
+  },
+  {
+    "id": "got_oxcross_battlefield",
+    "work_id": "got",
+    "name": "Поле битвы при Окскроссе (Разгром Стаффорда Ланнистера)",
+    "type": "location",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_tickler_rat_bucket",
+    "work_id": "got",
+    "name": "Ведро с крысами и факел пыток Щекотуна",
+    "type": "artifact",
+    "avatar_url": "🐀"
+  },
+  {
+    "id": "got_dagmer_cleftjaw",
+    "work_id": "got",
+    "name": "Дагмер Щербатый (Dagmer Cleftjaw - Старпом Теона)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_high_septon_fat",
+    "work_id": "got",
+    "name": "Верховный Септон (High Septon - Растерзан толпой)",
+    "type": "character",
+    "avatar_url": "📿"
+  },
+  {
+    "id": "got_spice_king_qarth",
+    "work_id": "got",
+    "name": "Пряный Король (The Spice King - Глава гильдии Кварта)",
+    "type": "character",
+    "avatar_url": "🏺"
+  },
+  {
+    "id": "got_kings_landing_harbor",
+    "work_id": "got",
+    "name": "Королевская гавань столицы (Проводы Мирцеллы в Дорн)",
+    "type": "location",
+    "avatar_url": "⛵"
+  },
+  {
+    "id": "got_jaime_strangling_chains",
+    "work_id": "got",
+    "name": "Тяжелые железные кандалы Джейме Ланнистера",
+    "type": "artifact",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_lord_of_bones_rattleshirt",
+    "work_id": "got",
+    "name": "Гремучая Рубашка (Lord of Bones - Вождь одичалых)",
+    "type": "character",
+    "avatar_url": "💀"
+  },
+  {
+    "id": "got_edd_tollett",
+    "work_id": "got",
+    "name": "Скорбный Эдд (Eddison Tollett - Дозорный)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_joffrey_hearteater_sword",
+    "work_id": "got",
+    "name": "Меч «Пожиратель Сердец» (Hearteater) короля Джоффри",
+    "type": "artifact",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_maegors_holdfast",
+    "work_id": "got",
+    "name": "Твердыня Мейгора в Красном Замке (Убежище знатных дам)",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_valyrian_vault_key",
+    "work_id": "got",
+    "name": "Золотой ключ Ксаро от Валирийского Хранилища",
+    "type": "artifact",
+    "avatar_url": "🗝️"
+  },
+  {
+    "id": "got_robb_talisa_wedding_ribbon",
+    "work_id": "got",
+    "name": "Брачная лента Семиконечной Звезды Робба и Талисы",
+    "type": "artifact",
+    "avatar_url": "🎀"
+  },
+  {
+    "id": "got_wildling_giants",
+    "work_id": "got",
+    "name": "Великаны Застенья (Giants of the Far North)",
+    "type": "character",
+    "avatar_url": "🦣"
+  },
+  {
+    "id": "got_flea_bottom_orphanage",
+    "work_id": "got",
+    "name": "Приют для сирот в Блошином Конце",
+    "type": "location",
+    "avatar_url": "🏚️"
+  },
+  {
+    "id": "got_anguy_archer",
+    "work_id": "got",
+    "name": "Ангай Лучник (Anguy - Снайпер Братства)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_red_keep_tyrell_pergola",
+    "work_id": "got",
+    "name": "Садовая беседка Тиреллов над морем в Красном Замке",
+    "type": "location",
+    "avatar_url": "🌺"
+  },
+  {
+    "id": "got_hoster_tully_funeral_boat",
+    "work_id": "got",
+    "name": "Погребальная ладья лорда Хостера Талли на Красном Зубце",
+    "type": "artifact",
+    "avatar_url": "⛵"
+  },
+  {
+    "id": "got_littlefinger_debt_ledgers",
+    "work_id": "got",
+    "name": "Учетные книги долгов Короны Железному Банку Браавоса",
+    "type": "artifact",
+    "avatar_url": "📚"
+  },
+  {
+    "id": "got_myr_sorcerer_bound",
+    "work_id": "got",
+    "name": "Колдун из Мира (Осквернитель Вариса в ящике)",
+    "type": "character",
+    "avatar_url": "🧙‍♂️"
+  },
+  {
+    "id": "got_selyse_baratheon",
+    "work_id": "got",
+    "name": "Леди Селиса Баратеон (Lady Selyse - Жена Станниса)",
+    "type": "character",
+    "avatar_url": "👑"
+  },
+  {
+    "id": "got_olivar_spy",
+    "work_id": "got",
+    "name": "Оливар (Olyvar - Шпион Мизинца)",
+    "type": "character",
+    "avatar_url": "🦚"
+  },
+  {
+    "id": "got_martyn_willem_lannister",
+    "work_id": "got",
+    "name": "Мартин и Виллем Ланнистеры (Юные оруженосцы)",
+    "type": "character",
+    "avatar_url": "👦"
+  },
+  {
+    "id": "got_orell_skinflanger",
+    "work_id": "got",
+    "name": "Орелл (Orell - Одичалый-оборотень с орлом)",
+    "type": "character",
+    "avatar_url": "🦅"
+  },
+  {
+    "id": "got_selyse_pickled_sons_jars",
+    "work_id": "got",
+    "name": "Стеклянные банки с эмбрионами сыновей Селисы",
+    "type": "artifact",
+    "avatar_url": "🫙"
+  },
+  {
+    "id": "got_steelshanks_walton",
+    "work_id": "got",
+    "name": "Уолтон Железные Икры (Steelshanks Walton)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_harrenhal_giant_bear",
+    "work_id": "got",
+    "name": "Бурый медведь-людоед в яме Харренхолла",
+    "type": "character",
+    "avatar_url": "🐻"
+  },
+  {
+    "id": "got_yunkai_gold_chests",
+    "work_id": "got",
+    "name": "Сундуки с чистым золотом Мудрых Господ Юнкая",
+    "type": "artifact",
+    "avatar_url": "💰"
+  },
+  {
+    "id": "got_mero_titans_bastard",
+    "work_id": "got",
+    "name": "Меро (Mero - Титанов Бастард, капитан Младших Сыновей)",
+    "type": "character",
+    "avatar_url": "⚔️"
+  },
+  {
+    "id": "got_lannister_maiden_wedding_cloak",
+    "work_id": "got",
+    "name": "Свадебный красно-золотой девичий плащ Ланнистеров",
+    "type": "artifact",
+    "avatar_url": "🧥"
+  },
+  {
+    "id": "got_roslin_frey",
+    "work_id": "got",
+    "name": "Рослин Фрей (Roslin Frey - Юная невеста Эдмура)",
+    "type": "character",
+    "avatar_url": "👰"
+  },
+  {
+    "id": "got_joyeuse_erenford",
+    "work_id": "got",
+    "name": "Джойез Эренфорд (Joyeuse - Восьмая жена Уолдера Фрея)",
+    "type": "character",
+    "avatar_url": "🧕"
+  },
+  {
+    "id": "got_ramsay_kraken_carved_box",
+    "work_id": "got",
+    "name": "Деревянная резная шкатулка Рамси с кракеном",
+    "type": "artifact",
+    "avatar_url": "📦"
+  },
+  {
+    "id": "got_thenns_cannibals",
+    "work_id": "got",
+    "name": "Племя людоедов Теннов (The Thenns)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_white_book_kingsguard",
+    "work_id": "got",
+    "name": "Белая Книга Королевской Гвардии (Книга Братьев)",
+    "type": "artifact",
+    "avatar_url": "📖"
+  },
+  {
+    "id": "got_fat_walda_bolton",
+    "work_id": "got",
+    "name": "Толстая Уолда Фрей-Болтон (Fat Walda - Жена Русе Болтона)",
+    "type": "character",
+    "avatar_url": "👰"
+  },
+  {
+    "id": "got_myranda_huntress",
+    "work_id": "got",
+    "name": "Миранда (Myranda - Любовница Рамси Сноу)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_mace_tyrell",
+    "work_id": "got",
+    "name": "Мейс Тирелл (Mace Tyrell - Верховный лорд Простора)",
+    "type": "character",
+    "avatar_url": "🌹"
+  },
+  {
+    "id": "got_champion_of_meereen",
+    "work_id": "got",
+    "name": "Чемпион Миэрина (Ознак зо Паль)",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_ser_pounce_cat",
+    "work_id": "got",
+    "name": "Сир Царапка (Ser Pounce - Кот принца Томмена)",
+    "type": "character",
+    "avatar_url": "🐱"
+  },
+  {
+    "id": "got_moon_door_eyrie_chasm",
+    "work_id": "got",
+    "name": "Лунная Дверь над бездной в Орлином Гнезде",
+    "type": "location",
+    "avatar_url": "🕳️"
+  },
+  {
+    "id": "got_tycho_nestoris",
+    "work_id": "got",
+    "name": "Тихо Несторис (Tycho Nestoris - Банкир Железного Банка)",
+    "type": "character",
+    "avatar_url": "🪙"
+  },
+  {
+    "id": "got_hizdahr_zo_loraq",
+    "work_id": "got",
+    "name": "Хиздар зо Лорак (Hizdahr zo Loraq - Знатный миэринец)",
+    "type": "character",
+    "avatar_url": "🏛️"
+  },
+  {
+    "id": "got_titan_of_braavos",
+    "work_id": "got",
+    "name": "Колосс «Титан Браавоса» над морской лагуной",
+    "type": "location",
+    "avatar_url": "🗿"
+  },
+  {
+    "id": "got_great_pyramid_meereen_hall",
+    "work_id": "got",
+    "name": "Тронный чертог Великой Пирамиды Миэрина",
+    "type": "location",
+    "avatar_url": "🔺"
+  },
+  {
+    "id": "got_yohn_royce",
+    "work_id": "got",
+    "name": "Лорд Джон Ройс (Yohn Royce - Бронзовый Джон)",
+    "type": "character",
+    "avatar_url": "🛡️"
+  },
+  {
+    "id": "got_moat_cailin_swamp_towers",
+    "work_id": "got",
+    "name": "Древняя болотная цитадель Ров Кейлин",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_ramsay_legitimization_scroll",
+    "work_id": "got",
+    "name": "Королевский указ об узаконивании Рамси Болтона",
+    "type": "artifact",
+    "avatar_url": "📜"
+  },
+  {
+    "id": "got_dongo_giant",
+    "work_id": "got",
+    "name": "Донго (Dongo - Великан с гигантским луком)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_war_mammoths_wall",
+    "work_id": "got",
+    "name": "Боевые мамонты армии одичалых",
+    "type": "character",
+    "avatar_url": "🦣"
+  },
+  {
+    "id": "got_leaf_child_of_forest",
+    "work_id": "got",
+    "name": "Листочек (Leaf - Дитя Леса)",
+    "type": "character",
+    "avatar_url": "🌿"
+  },
+  {
+    "id": "got_ternesio_terys_captain",
+    "work_id": "got",
+    "name": "Тернезио Терис (Капитан галеры «Дочь Титана»)",
+    "type": "character",
+    "avatar_url": "⛵"
+  },
+  {
+    "id": "got_runestone_vale",
+    "work_id": "got",
+    "name": "Замок Рунный Камень дома Ройсов в Долине",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_tywin_painted_eye_stones",
+    "work_id": "got",
+    "name": "Погребальные камни с нарисованными глазами лорда Тайвина",
+    "type": "artifact",
+    "avatar_url": "🪨"
+  },
+  {
+    "id": "got_trystane_martell",
+    "work_id": "got",
+    "name": "Принц Тристан Мартелл (Trystane Martell - Наследник Дорна)",
+    "type": "character",
+    "avatar_url": "☀️"
+  },
+  {
+    "id": "got_areo_hotah",
+    "work_id": "got",
+    "name": "Арео Хотах (Areo Hotah - Капитан гвардии Дорна)",
+    "type": "character",
+    "avatar_url": "🪓"
+  },
+  {
+    "id": "got_lollys_stokeworth",
+    "work_id": "got",
+    "name": "Лоллис Стокворт (Lollys Stokeworth - Невеста Бронна)",
+    "type": "character",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_water_gardens_sunspear",
+    "work_id": "got",
+    "name": "Водные Сады Солнечного Копья в Дорне",
+    "type": "location",
+    "avatar_url": "🌴"
+  },
+  {
+    "id": "got_castle_stokeworth_cliffs",
+    "work_id": "got",
+    "name": "Замок Стокворт на утесах Королевских Земель",
+    "type": "location",
+    "avatar_url": "🏰"
+  },
+  {
+    "id": "got_high_septon_corrupt",
+    "work_id": "got",
+    "name": "Верховный Септон (Развратный прелат столицы)",
+    "type": "character",
+    "avatar_url": "⛪"
+  },
+  {
+    "id": "got_the_waif_braavos",
+    "work_id": "got",
+    "name": "Бродяжка (The Waif - Служительница Многоликого)",
+    "type": "character",
+    "avatar_url": "🦯"
+  },
+  {
+    "id": "got_volantis_red_priestess",
+    "work_id": "got",
+    "name": "Красная Жрица Волантиса (Проповедница у моста)",
+    "type": "character",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_obara_sand",
+    "work_id": "got",
+    "name": "Обара Сэнд (Obara Sand - Старшая Песчаная Змейка)",
+    "type": "character",
+    "avatar_url": "🔱"
+  },
+  {
+    "id": "got_nymeria_sand",
+    "work_id": "got",
+    "name": "Нимерия Сэнд (Nymeria Sand - Песчаная Змейка с кнутом)",
+    "type": "character",
+    "avatar_url": "🐍"
+  },
+  {
+    "id": "got_tyene_sand",
+    "work_id": "got",
+    "name": "Тиена Сэнд (Tyene Sand - Дочь Элларии с кинжалами)",
+    "type": "character",
+    "avatar_url": "🗡️"
+  },
+  {
+    "id": "got_dornish_sands_camp",
+    "work_id": "got",
+    "name": "Палаточный лагерь Песчаных Змеек в дюнах Дорна",
+    "type": "location",
+    "avatar_url": "⛺"
+  },
+  {
+    "id": "got_winterfell_loyal_old_maid",
+    "work_id": "got",
+    "name": "Преданная служанка Старков («Север помнит»)",
+    "type": "character",
+    "avatar_url": "👵"
+  },
+  {
+    "id": "got_malko_slaver_captain",
+    "work_id": "got",
+    "name": "Малко (Malko - Капитан работорговцев Эссоса)",
+    "type": "character",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_septa_unella",
+    "work_id": "got",
+    "name": "Септа Юнелла (Septa Unella - Тюремщица Великой Септы)",
+    "type": "character",
+    "avatar_url": "🔔"
+  },
+  {
+    "id": "got_yezzan_zo_qaggaz",
+    "work_id": "got",
+    "name": "Еззан зо Каггаз (Yezzan zo Qaggaz - Владелец гладиаторов)",
+    "type": "character",
+    "avatar_url": "🟡"
+  },
+  {
+    "id": "got_the_thin_man_broker",
+    "work_id": "got",
+    "name": "Тонкий Человек (The Thin Man - Морской страховщик Браавоса)",
+    "type": "character",
+    "avatar_url": "⚖️"
+  },
+  {
+    "id": "got_ragmans_harbor_braavos",
+    "work_id": "got",
+    "name": "Тряпичная Гавань Браавоса (Рыбный рынок)",
+    "type": "location",
+    "avatar_url": "⚓"
+  },
+  {
+    "id": "got_dothraki_khalasar_moro",
+    "work_id": "got",
+    "name": "Кхаласар кхала Моро в Дотракийском Море",
+    "type": "character",
+    "avatar_url": "🐎"
+  },
+  {
+    "id": "got_harald_karstark",
+    "work_id": "got",
+    "name": "Лорд Харальд Карстарк (Harald Karstark - Лорд Кархолда)",
+    "type": "character",
+    "avatar_url": "☀️"
+  },
+  {
+    "id": "got_aeron_damphair_greyjoy",
+    "work_id": "got",
+    "name": "Эйрон Грейджой / Мокроусый (Жрец Утонувшего Бога)",
+    "type": "character",
+    "avatar_url": "🌊"
+  },
+  {
+    "id": "got_howland_reed_young",
+    "work_id": "got",
+    "name": "Хоуланд Рид (Howland Reed - Отец Миры и соратник Неда)",
+    "type": "character",
+    "avatar_url": "🦎"
+  },
+  {
+    "id": "got_gerold_hightower_bull",
+    "work_id": "got",
+    "name": "Сир Герольд Хайтауэр (Белый Бык - Лорд-командующий)",
+    "type": "character",
+    "avatar_url": "🐂"
+  },
+  {
+    "id": "got_kinvara_high_priestess",
+    "work_id": "got",
+    "name": "Кинвара (Kinvara - Верховная жрица Красного Храма Волантиса)",
+    "type": "character",
+    "avatar_url": "🔥"
+  },
+  {
+    "id": "got_lady_crane_actress",
+    "work_id": "got",
+    "name": "Леди Журавль (Lady Crane - Ведущая актриса театра Браавоса)",
+    "type": "character",
+    "avatar_url": "🎭"
+  },
+  {
+    "id": "got_dickon_tarly",
+    "work_id": "got",
+    "name": "Дикон Тарли (Dickon Tarly - Младший брат Сэма)",
+    "type": "character",
+    "avatar_url": "🏹"
+  },
+  {
+    "id": "got_lem_lemoncloak_rogue",
+    "work_id": "got",
+    "name": "Лим Желтый Плащ (Lem Lemoncloak - Разбойник Братства)",
+    "type": "character",
+    "avatar_url": "🍋"
+  },
+  {
+    "id": "got_lyanna_stark_tower",
+    "work_id": "got",
+    "name": "Лианна Старк (Lyanna Stark - Мать Джона Сноу)",
+    "type": "character",
+    "avatar_url": "🌹"
+  },
+  {
+    "id": "got_archmaester_ebrose_citadel",
+    "work_id": "got",
+    "name": "Архимейстер Эброз (Archmaester Ebrose - Наставник Цитадели)",
+    "type": "character",
+    "avatar_url": "📚"
+  },
+  {
+    "id": "got_ned_umber_boy",
+    "work_id": "got",
+    "name": "Нед Амбер (Ned Umber - 10-летний лорд Последнего Очага)",
+    "type": "character",
+    "avatar_url": "⛓️"
+  },
+  {
+    "id": "got_lannister_singing_soldiers",
+    "work_id": "got",
+    "name": "Солдаты Ланнистеров в Речных Землях (Эд Ширан)",
+    "type": "character",
+    "avatar_url": "🎶"
+  },
+  {
+    "id": "got_direwolf_nymeria_pack",
+    "work_id": "got",
+    "name": "Лютоволчица Нимерия (Nymeria - Вожак стаи в Речных Землях)",
+    "type": "beast",
+    "avatar_url": "🐺"
+  },
+  {
+    "id": "got_harry_strickland_golden",
+    "work_id": "got",
+    "name": "Капитан Гарри Стрикленд (Harry Strickland - Золотые Мечи)",
+    "type": "character",
+    "avatar_url": "🐘"
+  },
+  {
+    "id": "got_joffrey_crossbow",
+    "work_id": "got",
+    "name": "Арбалет короля Джоффри (Орудие убийства Тайвина и подарок Бронну)",
+    "type": "weapon",
+    "avatar_url": null
+  },
+  {
+    "id": "got_valyrian_sword_oathkeeper",
+    "work_id": "got",
+    "name": "Валирийский меч «Верный Клятве» (Oathkeeper)",
+    "type": "weapon",
+    "avatar_url": null
+  },
+  {
+    "id": "got_gendry_escape_rowboat",
+    "work_id": "got",
+    "name": "Гребная лодка побега Джендри",
+    "type": "artifact",
+    "avatar_url": null
+  },
+  {
+    "id": "got_rhaegal_dragon",
+    "work_id": "got",
+    "name": "Дракон Рейгаль (Зеленый дракон)",
+    "type": "artifact",
+    "avatar_url": null
+  },
+  {
+    "id": "got_viserion_dragon",
+    "work_id": "got",
+    "name": "Дракон Визерион (Кремовый / Ледяной Дракон)",
+    "type": "artifact",
+    "avatar_url": null
+  },
+  {
+    "id": "got_drogon_dragon",
+    "work_id": "got",
+    "name": "Дракон Дрогон (Черный дракон - Крылатая Смерть)",
+    "type": "artifact",
+    "avatar_url": null
+  },
+  {
+    "id": "got_winterfell",
+    "work_id": "got",
+    "name": "Винтерфелл (Winterfell - Оплот Севера)",
+    "type": "location",
+    "avatar_url": null
+  },
+  {
+    "id": "got_kings_landing",
+    "work_id": "got",
+    "name": "Королевская Гавань (King's Landing)",
+    "type": "location",
+    "avatar_url": null
+  },
+  {
+    "id": "got_the_wall",
+    "work_id": "got",
+    "name": "Стена и Чёрный Замок (The Wall & Castle Black)",
+    "type": "location",
+    "avatar_url": null
+  }
+]
